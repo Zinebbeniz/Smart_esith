@@ -1,0 +1,627 @@
+﻿id_seance;dateSeance;numDay;HD;HF;DureeMin;DureeMinDecimal;Salle;Prof;Groupe;Module;CodeModule;TypeSeance;Cursus;AppelFait
+532169;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle A5;ZAHER Aziz;CP3G1 CP3G2;Anglais;CPTCM33ANG;Cours;S5-GICPS5-Génie Industriel;Non
+532179;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle A5;ZAHER Aziz;CP3G1 CP3G2;Anglais;CPTCM33ANG;Cours;S5-GICPS5-Génie Industriel;Non
+532250;lundi 1 décembre 2025;lundi;08:30;12:30;04:00;4;Salle A9;BENHRA Jamal;LI3G1_A;Systèmes d'informations/ERP;LILIM34ERP;Cours;S5-GILIS5-Génie Industriel;Oui
+532260;lundi 1 décembre 2025;lundi;14:00;18:00;04:00;4;Salle A9;BENHRA Jamal;LI3G1_B LI3G2_B;Systèmes d'informations/ERP;LILIM34ERP;Cours;S5-GILIS5-Génie Industriel;Non
+532330;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle FC A16;GUESSOUS Adil;LI3G1_B LI3G2_B;Anglais;LITCM33ANG;Cours;S5-GILIS5-Génie Industriel;Non
+532510;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle D9;OUAZOURASSEN Jamal;GCL3G1;Communication en Espagnol;GCLM32;Cours;S5-Gestion de la Chaîne Logistique;Non
+532525;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle D9;OUAZOURASSEN Jamal;GCL3G2;Communication en Espagnol;GCLM32;Cours;S5-Gestion de la Chaîne Logistique;Non
+532700;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle D10;BELAM Mohamed;GCL3G2;Mathématiques;GCLM35MAT;Cours;S6-Gestion de la Chaîne Logistique;Non
+532712;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle D10;BELAM Mohamed;GCL3G1;Mathématiques;GCLM35MAT;Cours;S6-Gestion de la Chaîne Logistique;Non
+533131;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle G4;OUBAD Said;DEH3G1;Communication en Espagnol;DEHM27;Cours;S5-Développement en Habillement;Non
+533396;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle D2;BELAM Mohamed;GPH3G1;Mathématiques;GPHM35MAT;Cours;S6-Gestion de la Production en Habillement;Oui
+533408;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle D2;BELAM Mohamed;GPH3G2;Mathématiques;GPHM35MAT;Cours;S6-Gestion de la Production en Habillement;Non
+533802;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle A8;ZAHIR Btissam;DEH2G1;Interprétation du style d'une collection;Interp;Cours;S3-Licence Développement en Habillement;Oui
+533899;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle D6;HALOUI Mourad;GAS2G2;Techniques de Négociation;GASM237TN;Cours;S3-Licence Gestion des achats et sourcing;Oui
+534037;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle G3;BOUSFIHA Loubna;GCL2G1;Planification de la production;GCLM235PDP;Cours;S3-Licence Gestion de la Chaîne Logistique;Oui
+534062;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle G3;BOUSFIHA Loubna;GCL2G2;Planification de la production;GCLM235PDP;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534143;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle G2;OUAZOURASSEN Jamal;GCL2G2;Espagnol_S3;GCLM232ESP;Cours;S3-Licence Gestion de la Chaîne Logistique;Oui
+534156;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle G2;OUAZOURASSEN Jamal;GCL2G1;Espagnol_S3;GCLM232ESP;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534205;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle  D1;FRID Abdelouahed;GPH2G1;Analyse d'un circuit de fabrication;GPHM233ACF;Cours;S3-Licence Gestion de la Production en Habillement;Non
+534948;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle A13;MABROUKI Charif;BDM2G2;Gestion de production;GI_BDMM235GP;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+534958;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle A13;MABROUKI Charif;BDM2G1;Gestion de production;GI_BDMM235GP;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+535094;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle FC A16;RHARBAOUI Nadia;EO2G2_B EO2G2_C;Communication_S4;GI_EOSMM245FR;Cours;S4-EOSMS4-Ingénieur Génie Industriel;Non
+535119;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle FC A16;RHARBAOUI Nadia;EO2G1_A EO2G1_B;Communication_S4;GI_EOSMM245FR;Cours;S4-EOSMS4-Ingénieur Génie Industriel;Non
+535326;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle GS3;DJOUDI Fatna;SL2G2_B SL2G2_C;Gestion des achats et sourcing -Vente-Négociation;GI_SLSCMM233GASVN;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+535336;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle GS3;DJOUDI Fatna;SL2G1_A SL2G1_B;Gestion des achats et sourcing -Vente-Négociation;GI_SLSCMM233GASVN;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+535400;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle GS4;ABOULAICH Abdelghani;SL2G1_A SL2G1_B;Management de la maintenance / TPM;GI_SLSCMM231TPM;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+535410;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle GS4;ABOULAICH Abdelghani;SL2G2_B SL2G2_C;Management de la maintenance / TPM;GI_SLSCMM231TPM;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+535437;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle A14;OUARRACHT Salah Eddine;ITTI2G1;Espagnol;ITTIM235ESP;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Oui
+535545;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle GS3;BEN ABDELOUAHAB Abdeslam;SL2G2_B SL2G2_C;Gestion des Stocks et approvisionnement;GI_SLSCMM233GSA;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Oui
+535555;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle GS3;BEN ABDELOUAHAB Abdeslam;SL2G1_A SL2G1_B;Gestion des Stocks et approvisionnement;GI_SLSCMM233GSA;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+535922;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Salle A20;CHEMSI Ghizlane;D&M1G1;Study et Life Skills;MDMM116SOFT;Cours;S1-Master Distribution et Merchandising;Non
+535968;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle A4;NAJIB Dalila;D&M1G1;Marketing de la Distribution;MDMM113MKDI;Cours;S1-Master Distribution et Merchandising;Oui
+535975;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle A4;NAJIB Dalila;D&M1G1;Marketing de la Distribution;MDMM113MKDI;Cours;S1-Master Distribution et Merchandising;Non
+536012;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle A12;ABIA Nora;MPTH1G1;L’Histoire, actualité et tendance de la Mode;MPTHM114HAT;Cours;S1-Master Management de Produit Textile-Habillement;Non
+536024;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Salle A21;AZHAR Rachid;MPTH1G1;Espagnol_S1;MPTHM117ESP;Cours;S1-Master Management de Produit Textile-Habillement;Non
+536097;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Salle A21;AASSOUL Abderrahim;MPTH1G1;Droit Commercial et Droit du Travail;MPTHM113DROI;Cours;S1-Master Management de Produit Textile-Habillement;Non
+536107;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Salle A20;AASSOUL Abderrahim;D&M1G1;Droit commerciale;MDMM114DROI;Cours;S1-Master Distribution et Merchandising;Non
+536525;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle G1;BENNAR Abdelkrim;GPT1G2;Mathématique;GPTM113MATH;Cours;S1-Licence Gestion de la Production Textile;Non
+536535;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle G1;BENNAR Abdelkrim;GPT1G1;Mathématique;GPTM113MATH;Cours;S1-Licence Gestion de la Production Textile;Non
+536555;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle D3;TARBOUI Mohamed;GPT1G1;Travail avec méthode E1;GPTM117METE1;Cours;S1-Licence Gestion de la Production Textile;Non
+536568;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle D3;TARBOUI Mohamed;GPT1G2;Travail avec méthode E1;GPTM117METE1;Cours;S1-Licence Gestion de la Production Textile;Non
+537063;lundi 1 décembre 2025;lundi;08:30;10:00;01:30;1,5;Salle A23;DRISSI Hicham;GAS1G1;Comptabilité générale;GASM113CGL;Cours;S1-Licence Gestion des achats et sourcing;Oui
+537103;lundi 1 décembre 2025;lundi;10:15;11:45;01:30;1,5;Salle A23;DRISSI Hicham;GAS1G2;Comptabilité générale;GASM113CGL;Cours;S1-Licence Gestion des achats et sourcing;Non
+537289;lundi 1 décembre 2025;lundi;08:30;10:00;01:30;1,5;Salle A24;MANIANI Abdelhadi;GAS1G2;Analyse du contexte de l’entreprise;GASM111ACE;Cours;S1-Licence Gestion des achats et sourcing;Oui
+537297;lundi 1 décembre 2025;lundi;10:15;11:45;01:30;1,5;Salle A24;MANIANI Abdelhadi;GAS1G1;Analyse du contexte de l’entreprise;GASM111ACE;Cours;S1-Licence Gestion des achats et sourcing;Non
+537401;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Salle A23;CHEMSI Ghizlane;ELOG1G1;Study et Life Skills;ELOGM117SOFT;Cours;S1-Master E-Logistique;Non
+537715;lundi 1 décembre 2025;lundi;08:30;10:00;01:30;1,5;Amphithéâtre 2;ACHTAICH Naceur;INGTCG4.1 INGTCG4.2;Mathématiques appliquées;GI_TCM114MATH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Oui
+537730;lundi 1 décembre 2025;lundi;10:15;11:45;01:30;1,5;Amphithéâtre 2;ACHTAICH Naceur;INGTCG3.1 INGTCG3.2;Mathématiques appliquées;GI_TCM114MATH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Oui
+537947;lundi 1 décembre 2025;lundi;08:30;10:00;01:30;1,5;Amphithéâtre 4;MORDANE Soumia;INGTCG2.1 INGTCG2.2;Mécanique des fluides;GI_TCM111MEF;Cours;S1-GITCS1-Ingénieur Génie Industriel;Oui
+537956;lundi 1 décembre 2025;lundi;10:15;11:45;01:30;1,5;Amphithéâtre 4;MORDANE Soumia;INGTCG1.1 INGTCG1.2;Mécanique des fluides;GI_TCM111MEF;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537983;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Amphithéâtre 2;BENATIK Abdellah;INGTCG3.1 INGTCG3.2;Électrotechnique;GI_TCM115ELTT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537995;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Amphithéâtre 2;BENATIK Abdellah;INGTCG4.1 INGTCG4.2;Électrotechnique;GI_TCM115ELTT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538158;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Salle A4;LMARIOUH Jamal;ELOG1G1;Notions générales de la logistique;ELOGM113NL;.;S1-Master E-Logistique;Non
+538177;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle B3;LMARIOUH Jamal;ELOG2G1;Projets Logistiques;ELOGM234PLO;Cours;S3-Master E-Logistique;Non
+538256;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle A6;OUBAD Said;CTM2G1;Espagnol;CTMM232ESP;Cours;S3-Chimie et traitement des matériaux;Non
+538335;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle D8;AIT JAAD Jamal;GPH2G2;Gestion qualite produit;GPHM232GQP;Cours;S3-Licence Gestion de la Production en Habillement;Non
+538388;lundi 1 décembre 2025;lundi;14:15;17:15;03:00;3;Salle A8;ARFI Hassan;GAS1G2;Exploitation de l’informatique;GASM125INFO;Cours;S2-Licence Gestion des achats et sourcing;Non
+538426;lundi 1 décembre 2025;lundi;08:30;11:30;03:00;3;Bonneterie;HISSI Abdelkabir;GPT1G2;Mise en oeuvre des opérations de tricotage 1 : Processus;GPTM116TRI;Cours;S1-Licence Gestion de la Production Textile;Non
+538638;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle G1;TAZI Selma;GPH3G2;Recherche d'emploi et création d'entreprise E1;GPHM34E1;Cours;S6-Gestion de la Production en Habillement;Oui
+538648;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle G1;TAZI Selma;GPH3G1;Recherche d'emploi et création d'entreprise E1;GPHM34E1;Cours;S6-Gestion de la Production en Habillement;Non
+538697;lundi 1 décembre 2025;lundi;08:30;10:00;01:30;1,5;Atelier Tissage;MESNAOUI Redouane;GPT1G1;Mise en œuvre des opérations de tissage 1 : Processus E1;GPTM111TISSE1;Cours;S1-Licence Gestion de la Production Textile;Non
+538706;lundi 1 décembre 2025;lundi;10:15;11:45;01:30;1,5;Atelier Tissage;MESNAOUI Redouane;GPT1G1;Mise en œuvre des opérations de tissage 1 : Processus E1;GPTM111TISSE1;Cours;S1-Licence Gestion de la Production Textile;Non
+538782;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Salle A22;EDDIAI Adil;CTM1G1;Transferts thermiques;CTMM111TT;Cours;S1-Chimie et traitement des matériaux;Non
+538787;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Salle A22;EDDIAI Adil;CTM1G1;Transferts thermiques;CTMM111TT;Cours;S1-Chimie et traitement des matériaux;Non
+538874;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Amphithéâtre 6;MOULOUD Abdelfattah;TH3G1 TH3G2;Contrôle qualité en habillement;THTHM36CON;Cours;S5-GITHS5-Génie Industriel;Oui
+538878;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Amphithéâtre 6;MOULOUD Abdelfattah;TH3G1 TH3G2;Contrôle qualité en habillement;THTHM36CON;Cours;S5-GITHS5-Génie Industriel;Non
+538884;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle FC A16;GUESSOUS Adil;CTM1G1;Anglais_S1;CTMM116ANG;Cours;S1-Chimie et traitement des matériaux;Oui
+539012;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Amphithéâtre 4;BAHASSINE Said;INGTCG2.1 INGTCG2.2;Programmation Python 1;GI_TCM117PYTH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539022;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Amphithéâtre 4;BAHASSINE Said;INGTCG1.1 INGTCG1.2;Programmation Python 1;GI_TCM117PYTH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539065;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Atelier 1 confection;NIBRASSE Majd;DEH2G1;Réalisation des patrons de base pour enfant E2;DEHM233RPBEE2;Cours;S3-Licence Développement en Habillement;Non
+539070;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;G5;BOUKHDIR Khalid;IMS1G1;Programmation Python Avancée;IMSM124PRPYT;Cours;S2-Ingénieur Informatique et Management des systèmes;Non
+539139;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle B3;BENHADDOU Najib;ELOG2G1;Droit appliqué à la logistique;ELOGM233DAL;Cours;S3-Master E-Logistique;Oui
+539145;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle B3;BENHADDOU Najib;ELOG2G1;Droit appliqué à la logistique;ELOGM233DAL;Cours;S3-Master E-Logistique;Non
+539180;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle D6;KHOUBBANE Hajar;GAS2G1;Anglais_S3;GASM235ANG;Cours;S3-Licence Gestion des achats et sourcing;Non
+539194;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Salle A1;BOUZIANE Houssin;GCL2G1;Anglais_S3;GCLM232ANG;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+539197;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Salle A1;BOUZIANE Houssin;GCL2G2;Anglais_S3;GCLM232ANG;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+539234;lundi 1 décembre 2025;lundi;14:15;17:15;03:00;3;Amphithéâtre 5;LAHRACHE Sanaa;BDM2G1 BDM2G2;Marketing opérationnel;GI_BDMM243MO;Cours;S4-BDMS4-Ingénieur Génie Industriel;Non
+539352;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle FC A17;KADIRI Sidi Mohamed;BDM2G1;Techniques de résolution de problèmes;GI_BDMM244TRP;Cours;S4-BDMS4-Ingénieur Génie Industriel;Oui
+539361;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle FC A17;KADIRI Sidi Mohamed;BDM2G2;Techniques de résolution de problèmes;GI_BDMM244TRP;Cours;S4-BDMS4-Ingénieur Génie Industriel;Non
+539370;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle A10;;LI3G2_C;Certification WMS Speed;LILIM28WMSR;Cours;S5-GILIS5-Génie Industriel;Non
+539373;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle A10;;LI3G1_A;Certification WMS Speed;LILIM28WMSR;Cours;S5-GILIS5-Génie Industriel;Non
+539488;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle A13;TETOUANI Samir;HSE1G1;Sûreté de fonctionnement;HSEM113SUR;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+539560;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle A6;TETOUANI Samir;CTM2G1;Sciences de Données et IA;CTMM236SDIA;Cours;S3-Chimie et traitement des matériaux;Non
+539566;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Amphithéâtre 6;SORDO Mohammed Said;GPH1G1 GPH1G2;Fonction de travail et formation;GPHM117FON;Cours;S1-Licence Gestion de la Production en Habillement;Non
+539577;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Amphithéâtre 5;OUNASSAR Saadia;GPH1G1 GPH1G2;Analyse de patrons;GPHM112APA;Cours;S1-Licence Gestion de la Production en Habillement;Non
+539593;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G1;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+539596;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G1;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+539601;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle A6;EL BOUCHTI Mehdi;CTM2G1;Recherche et Innovation;CTMM237RI;Cours;S3-Chimie et traitement des matériaux;Non
+539603;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;G5;SOULHI Aziz;IMS1G1;Mécanique des Fluides et des Solides;IMSM112MECF;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+539605;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;G5;SOULHI Aziz;IMS1G1;Mécanique des Fluides et des Solides;IMSM112MECF;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+539612;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle D7;BRICHA Saad;GAS2G1;Gestion des approvisionnements;GASM233GAPO;Cours;S3-Licence Gestion des achats et sourcing;Non
+539614;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle D7;BRICHA Saad;GAS2G2;Gestion des approvisionnements;GASM233GAPO;Cours;S3-Licence Gestion des achats et sourcing;Non
+539619;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle D4;NIBRASSE Majd;DEH1G1;Fonction de travail et formation;DEHM117FON;Cours;S1-Licence Développement en Habillement;Oui
+539621;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle D4;NIBRASSE Majd;DEH1G1;Fonction de travail et formation;DEHM117FON;Cours;S1-Licence Développement en Habillement;Non
+539636;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle FC A15;NADI Ayoub;ITTI1G1;Chimie;ITTIM114CH;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+539693;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle A18;MOZHER Abdeslam;IMS2G1;Programmation Orientée Objet (Niveau 2 : Java);IMSM232POON2;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+539745;lundi 1 décembre 2025;lundi;08:30;10:00;01:30;1,5;Amphithéâtre 3;AKEF Abdelilah;INGTCG1.1 INGTCG1.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Oui
+539750;lundi 1 décembre 2025;lundi;10:15;11:45;01:30;1,5;Amphithéâtre 3;AKEF Abdelilah;INGTCG2.1 INGTCG2.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539755;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Amphithéâtre 1;AKEF Abdelilah;INGTCG4.1 INGTCG4.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539765;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Amphithéâtre 1;AKEF Abdelilah;INGTCG3.1 INGTCG3.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539817;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle A3;LAMZAOUEK Hicham;EO2G1_A EO2G1_B;Gestion des achats et sourcing -Vente-Négociation;GI_EOSMM233GASVN;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+539827;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle A3;LAMZAOUEK Hicham;EO2G2_B EO2G2_C;Gestion des achats et sourcing -Vente-Négociation;GI_EOSMM233GASVN;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+539872;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle B5;SOULHI Aziz;MPTH2G1;Eco-Conception, Développement et performance durables;MPTHM233ECDPD;Cours;S3-Master Management de Produit Textile-Habillement;Non
+539908;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle B4;ALOUAOUI Seloua;D&M2G1;Techniques de Ventes;MDMM232TDV;Cours;S3-Master Distribution et Merchandising;Non
+539909;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle FC A15;OUADERHMAN Tayeb;CTM1G1;Mathématique;CTMM115MATH;Cours;S1-Chimie et traitement des matériaux;Non
+539946;lundi 1 décembre 2025;lundi;14:15;15:45;01:30;1,5;Salle G3;ATWANI Mariam;GCL2G2;Gestion des approvisionnements;GCLM237GA;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+539947;lundi 1 décembre 2025;lundi;16:00;17:30;01:30;1,5;Salle G3;ATWANI Mariam;GCL2G1;Gestion des approvisionnements;GCLM237GA;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+539948;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle D9;SIARI Abdellah;GPH2G1;Techniques d'implantation et d'équilibrage;GPHM236TIE;Cours;S3-Licence Gestion de la Production en Habillement;Non
+539950;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle D9;SIARI Abdellah;GPH2G2;Techniques d'implantation et d'équilibrage;GPHM236TIE;Cours;S3-Licence Gestion de la Production en Habillement;Non
+540015;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Amphithéâtre 1Evaluation Finale;ZOUAOUI Saad;ELOG1G1;Développement d’application de bases de données E1;ELOGM115E1;Cours;S1-Master E-Logistique;Non
+540016;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle B3;MHAID Abdelhakim;ELOG2G1;Gestion des ressources humaines;ELOGM233RH;Cours;S3-Master E-Logistique;Non
+540031;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle B4;AMELLAL Issam;D&M2G1;Gestion de projets;MDMM234GP;Cours;S3-Master Distribution et Merchandising;Non
+540048;lundi 1 décembre 2025;lundi;14:00;17:00;03:00;3;Salle A24;DRISSI Hicham;IMS2G1;Comptabilité;IMSM234COMP;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+540056;lundi 1 décembre 2025;lundi;08:45;11:45;03:00;3;Salle A3;MAROINE Abdelaziz;CP3G1 CP3G2;Gestion de prototypage;CPCPM35GES;Cours;S5-GICPS5-Génie Industriel;Oui
+540088;lundi 1 décembre 2025;lundi;14:15;17:15;03:00;3;Amphithéâtre 3;ZAIM Faiçal;TH3G1 TH3G2;Productique Filature;THTHM35GESF;Cours;S5-GITHS5-Génie Industriel;Non
+540120;lundi 1 décembre 2025;lundi;14:00;15:30;01:30;1,5;Salle GS4;SERGHINI Abdelhamid;SL2G1_A SL2G1_B;Textile Amont : Filature;GI_SLSCMM237FIL;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+540124;lundi 1 décembre 2025;lundi;15:45;17:15;01:30;1,5;Salle GS4;SERGHINI Abdelhamid;SL2G2_B SL2G2_C;Textile Amont : Filature;GI_SLSCMM237FIL;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+540141;lundi 1 décembre 2025;lundi;08:45;10:15;01:30;1,5;Salle A5;FILALI EL GARCH Faiçal;HSE1G1;Dangers inhérents à l’opérateur humain et au milieu de travail;HSEM114DIOH;Cours;S1-Master Hygiène, Sécurité et Environnement;Oui
+540148;lundi 1 décembre 2025;lundi;10:30;12:00;01:30;1,5;Salle A5;FILALI EL GARCH Faiçal;HSE1G1;Dangers inhérents à l’opérateur humain et au milieu de travail;HSEM114DIOH;Cours;S1-Master Hygiène, Sécurité et Environnement;Oui
+531880;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A3;BELRHITI ALAOUI Amine;TH3G1;Commerce International;THTHM34COM;Cours;S5-GITHS5-Génie Industriel;Non
+531895;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A3;BELRHITI ALAOUI Amine;TH3G2;Commerce International;THTHM34COM;Cours;S5-GITHS5-Génie Industriel;Non
+531910;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A4;MERS Soufiane;TH3G2;Anglais;THTCM33ANG;Cours;S5-GITHS5-Génie Industriel;Non
+531923;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A4;MERS Soufiane;TH3G1;Anglais;THTCM33ANG;Cours;S5-GITHS5-Génie Industriel;Non
+531948;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A3;SERGHINI Abdelhamid;TH3G1;Optimisation de la production habillement;THTHM36OPTH;Cours;S5-GITHS5-Génie Industriel;Non
+531960;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A3;SERGHINI Abdelhamid;TH3G2;Optimisation de la production habillement;THTHM36OPTH;Cours;S5-GITHS5-Génie Industriel;Non
+531994;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A4;OUAZOURASSEN Jamal;TH3G2;Espagnol;THTCM33ESP;Cours;S5-GITHS5-Génie Industriel;Non
+532010;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A4;OUAZOURASSEN Jamal;TH3G1;Espagnol;THTCM33ESP;Cours;S5-GITHS5-Génie Industriel;Non
+532164;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A5;TAZI Hasnaa;CP3G1 CP3G2;Marketing International;CPCPM34MAR;Cours;S5-GICPS5-Génie Industriel;Non
+532194;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle A5;LAHRACHE Sanaa;CP3G1 CP3G2;Gestion des circuits de distribution;CPCPM29GES;Cours;S5-GICPS5-Génie Industriel;Non
+532236;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A5;AZHAR Rachid;CP3G1 CP3G2;Espagnol;CPTCM33ESP;Cours;S5-GICPS5-Génie Industriel;Non
+532270;mardi 2 décembre 2025;mardi;08:30;12:30;04:00;4;Salle A9;BENHRA Jamal;LI3G2_C;Systèmes d'informations/ERP;LILIM34ERP;Cours;S5-GILIS5-Génie Industriel;Non
+532376;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle D9;ABOULAICH Abdelghani;GCL3G1;Gestion des ressources logistiques E1;GCLM30E1;Cours;S5-Gestion de la Chaîne Logistique;Non
+532386;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle D9;ABOULAICH Abdelghani;GCL3G2;Gestion des ressources logistiques E1;GCLM30E1;Cours;S5-Gestion de la Chaîne Logistique;Non
+532396;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A11;LAAZIZ EL Hassan;GCL3G2;ERP;GCLM28E1;Cours;S5-Gestion de la Chaîne Logistique;Non
+532406;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A11;LAAZIZ EL Hassan;GCL3G1;ERP;GCLM28E1;Cours;S5-Gestion de la Chaîne Logistique;Non
+532476;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle D9;SERGHINI Abdelhamid;GCL3G1;Coûts de revient E2;GCLM31E2;Cours;S5-Gestion de la Chaîne Logistique;Non
+532493;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle D9;SERGHINI Abdelhamid;GCL3G2;Coûts de revient E2;GCLM31E2;Cours;S5-Gestion de la Chaîne Logistique;Non
+532570;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle D10;ADMANT Ahmed;GCL3G2;Transport;GCLM29;Cours;S5-Gestion de la Chaîne Logistique;Non
+532585;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle D10;ADMANT Ahmed;GCL3G1;Transport;GCLM29;Cours;S5-Gestion de la Chaîne Logistique;Non
+532746;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle D8;IDRISSI MOUJIB Salwa;GAS3G1;Recherche d'emploi et création d'entreprise E3;GASM34E3;Cours;S6-Gestion des achats et sourcing;Non
+532758;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle D8;IDRISSI MOUJIB Salwa;GAS3G2;Recherche d'emploi et création d'entreprise E3;GASM34E3;Cours;S6-Gestion des achats et sourcing;Non
+532991;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A1;MERS Soufiane;IMS3G1;Anglais;IMS36ANG;Cours;S5-Informatique et Management des systèmes;Non
+533002;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A13;OUBAD Said;IMS3G1;Espagnol;IMS36ESP;Cours;S5-Informatique et Management des systèmes;Non
+533106;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle G4;IDRISSI MOUJIB Salwa;DEH3G1;Recherche d'emploi et création d'entreprise E3;DEHM34E3;Cours;S6-Développement en Habillement;Non
+533119;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle G4;BELAM Mohamed;DEH3G1;Mathématiques;DEHM35MAT;Cours;S6-Développement en Habillement;Non
+533284;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle  D1;SIARI Abdellah;GPH3G1;Coordination de l'expédition E2;GPHM27E2;Cours;S5-Gestion de la Production en Habillement;Non
+533296;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle  D1;SIARI Abdellah;GPH3G2;Coordination de l'expédition E2;GPHM27E2;Cours;S5-Gestion de la Production en Habillement;Non
+533524;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Amphithéâtre 5;ELAMIRI Laila;GPT3G1;Assurance qualité E2;GPTM34E2;Cours;S6-Gestion de la Production Textile;Non
+533539;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Amphithéâtre 5;ELAMIRI Laila;GPT3G2;Assurance qualité E2;GPTM34E2;Cours;S6-Gestion de la Production Textile;Non
+533600;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle D2;BELAM Mohamed;GPT3G2;Mathématiques;GPTM31MAT;Cours;S6-Gestion de la Production Textile;Non
+533612;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle D2;BELAM Mohamed;GPT3G1;Mathématiques;GPTM31MAT;Cours;S6-Gestion de la Production Textile;Non
+533675;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle D4;MESNAOUI Redouane;GPT3G1;Optimisation de la production 1 : Diagnostic;GPTM29E2;.;S5-Gestion de la Production Textile;Non
+533685;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle D4;MESNAOUI Redouane;GPT3G2;Optimisation de la production 1 : Diagnostic;GPTM29E2;.;S5-Gestion de la Production Textile;Non
+533768;mardi 2 décembre 2025;mardi;14:15;17:15;03:00;3;Salle D7;DJOUDI Fatna;GAS3G1;Évaluation de la performance des fournisseurs;GASM28;Cours;S5-Gestion des achats et sourcing;Non
+533815;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle G4;AZHAR Rachid;DEH2G1;Espagnol_S3;DEHM234ESP;Cours;S3-Licence Développement en Habillement;Non
+533827;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle G4;EL KABIL Rachid;DEH2G1;Physique E1;DEHM235PHYE1;Cours;S3-Licence Développement en Habillement;Non
+533914;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle D6;HALOUI Mourad;GAS2G1;Techniques de Négociation;GASM237TN;Cours;S3-Licence Gestion des achats et sourcing;Non
+534215;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle D3;FRID Abdelouahed;GPH2G2;Analyse d'un circuit de fabrication;GPHM233ACF;Cours;S3-Licence Gestion de la Production en Habillement;Non
+534282;mardi 2 décembre 2025;mardi;14:15;17:15;03:00;3;Salle D8;BRICHA Saad;GAS3G2;Négociation des offres retenues;GASM31;Cours;S5-Gestion des achats et sourcing;Non
+534759;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A1;MERS Soufiane;ITTI2G1;Anglais;ITTIM235ANG;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+534793;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A13;OUBAD Said;IMS2G1;Espagnol_S3;IMSM233ESP;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+534818;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A14;RHARBAOUI Nadia;IMS2G1;Communication_S4;IMSM242FR;Cours;S4-Ingénieur Informatique et Management des systèmes;Non
+534843;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A14;RHARBAOUI Nadia;ITTI2G1;Communication;ITTIM244COM;Cours;S4-Ingénierie des Textiles Techniques et Intelligents;Non
+534893;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle A1;MAROINE Abdelaziz;IMS2G1;Fabrication Assistée par Ordinateurs (FAO);IMSM235FAO;Cours;S3-Ingénieur Informatique et Management des systèmes;Oui
+534927;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A18;BOUTAKKA Hassan;BDM2G2;Espagnol_S3;GI_BDMM236ESP;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+534939;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A18;BOUTAKKA Hassan;BDM2G1;Espagnol_S3;GI_BDMM236ESP;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+534970;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A18;HLYAL Mustapha;BDM2G1;Logistique;GI_BDMM235LOG;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+534979;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A18;HLYAL Mustapha;BDM2G2;Logistique;GI_BDMM235LOG;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+534990;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle FC A17;GUESSOUS Adil;BDM2G2;Anglais_S3;GI_BDMM236ANG;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+535003;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle FC A17;GUESSOUS Adil;BDM2G1;Anglais_S3;GI_BDMM236ANG;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+535302;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle GS4;OUBAD Said;SL2G1_A SL2G1_B;Espagnol_S3;GI_SLSCMM236ESP;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+535315;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle GS4;OUBAD Said;SL2G2_B SL2G2_C;Espagnol_S3;GI_SLSCMM236ESP;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+535632;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle G3;AZHAR Rachid;GPT2G1;Espagnol_S3;GPTM232ESP;Cours;S3-Licence Gestion de la Production Textile;Non
+535645;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle G3;AZHAR Rachid;GPT2G2;Espagnol_S3;GPTM232ESP;Cours;S3-Licence Gestion de la Production Textile;Non
+535806;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A19;BOUTAKKA Hassan;HSE1G1;Espagnol_S1;HSEM117ESP;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+535844;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A19;EL BOUCHTI Mehdi;HSE1G1;Développement durable;HSEM112DD;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+535881;mardi 2 décembre 2025;mardi;14:15;15:45;01:30;1,5;Salle A20;ALOUAOUI Seloua;D&M1G1;Marketing;MDMM111MARKT;Cours;S1-Master Distribution et Merchandising;Non
+535886;mardi 2 décembre 2025;mardi;16:00;17:30;01:30;1,5;Salle A20;ALOUAOUI Seloua;D&M1G1;Marketing;MDMM111MARKT;Cours;S1-Master Distribution et Merchandising;Non
+536447;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle D11;OUAZOURASSEN Jamal;GPT1G1;Espagnol;GPTM115ESPS1;Cours;S2-Licence Gestion de la Production Textile;Non
+536460;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle D11;OUAZOURASSEN Jamal;GPT1G2;Espagnol;GPTM115ESPS1;Cours;S2-Licence Gestion de la Production Textile;Non
+536473;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle D12;HOUMANE Jamal;GPT1G2;Anglais;GPTM115ANGS1;Cours;S2-Licence Gestion de la Production Textile;Non
+536486;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle D12;HOUMANE Jamal;GPT1G1;Anglais;GPTM115ANGS1;Cours;S2-Licence Gestion de la Production Textile;Non
+536651;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A13;EL KABIL Rachid;GCL1G1;Physique E1;GCLM115PHYE1;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536664;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A13;EL KABIL Rachid;GCL1G2;Physique E1;GCLM115PHYE1;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536701;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle D11;TARBOUI Mohamed;GCL1G1;Travail avec méthode E1;GCLM117METE1;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536714;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle D11;TARBOUI Mohamed;GCL1G2;Travail avec méthode E1;GCLM117METE1;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536767;mardi 2 décembre 2025;mardi;14:15;17:15;03:00;3;Salle Dessin;OUNASSAR Saadia;GPH1G2;Analyse de patrons;GPHM112APA;Cours;S1-Licence Gestion de la Production en Habillement;Non
+536825;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Atelier 2 confection;AIT JAAD Jamal;GPH1G1;Technologie des machines et équipements;GPHM114TME;Cours;S1-Licence Gestion de la Production en Habillement;Non
+536835;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Salle D10;HOUMANE Jamal;GPH1G1;Anglais;GPHM116ANGS1;Cours;S2-Licence Gestion de la Production en Habillement;Non
+536848;mardi 2 décembre 2025;mardi;10:15;11:45;01:30;1,5;Salle D10;HOUMANE Jamal;GPH1G2;Anglais;GPHM116ANGS1;Cours;S2-Licence Gestion de la Production en Habillement;Non
+537064;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Salle A23;DRISSI Hicham;GAS1G1;Comptabilité générale;GASM113CGL;Cours;S1-Licence Gestion des achats et sourcing;Non
+537104;mardi 2 décembre 2025;mardi;10:15;11:45;01:30;1,5;Salle A23;DRISSI Hicham;GAS1G2;Comptabilité générale;GASM113CGL;Cours;S1-Licence Gestion des achats et sourcing;Non
+537157;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A23;HILAL Mustapha;GAS1G1;Espagnol;GASM116ESPS1;Cours;S2-Licence Gestion des achats et sourcing;Non
+537170;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A23;HILAL Mustapha;GAS1G2;Espagnol;GASM116ESPS1;Cours;S2-Licence Gestion des achats et sourcing;Non
+537745;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Amphithéâtre 1;ACHTAICH Naceur;INGTCG1.1 INGTCG1.2;Mathématiques appliquées;GI_TCM114MATH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537760;mardi 2 décembre 2025;mardi;10:15;11:45;01:30;1,5;Amphithéâtre 1;ACHTAICH Naceur;INGTCG2.1 INGTCG2.2;Mathématiques appliquées;GI_TCM114MATH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537823;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Amphithéâtre 1;CHAMLAL Hasna;INGTCG1.1 INGTCG1.2;Statistique appliquée;GI_TCM114STAT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537833;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Amphithéâtre 1;CHAMLAL Hasna;INGTCG2.1 INGTCG2.2;Statistique appliquée;GI_TCM114STAT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537921;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Amphithéâtre 3;AILANE Abdellah;INGTCG2.1 INGTCG2.2;Informatique Industriel /API;GI_TCM113INFI;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537934;mardi 2 décembre 2025;mardi;10:15;11:45;01:30;1,5;Amphithéâtre 3;AILANE Abdellah;INGTCG1.1 INGTCG1.2;Informatique Industriel /API;GI_TCM113INFI;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537965;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Amphithéâtre 5;MORDANE Soumia;INGTCG4.1 INGTCG4.2;Mécanique des fluides;GI_TCM111MEF;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537974;mardi 2 décembre 2025;mardi;10:15;11:45;01:30;1,5;Amphithéâtre 5;MORDANE Soumia;INGTCG3.1 INGTCG3.2;Mécanique des fluides;GI_TCM111MEF;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538007;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Amphithéâtre 2;BENATIK Abdellah;INGTCG2.1 INGTCG2.2;Électrotechnique;GI_TCM115ELTT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538019;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Amphithéâtre 2;BENATIK Abdellah;INGTCG1.1 INGTCG1.2;Électrotechnique;GI_TCM115ELTT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538441;mardi 2 décembre 2025;mardi;08:30;11:30;03:00;3;Bonneterie;HISSI Abdelkabir;GPT1G1;Mise en oeuvre des opérations de tricotage 1 : Processus;GPTM116TRI;Cours;S1-Licence Gestion de la Production Textile;Non
+538610;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle B6;FILALI EL GARCH Faiçal;HSE2G1;Projet d'intégration;HSEM235PI;Cours;S3-Master Hygiène, Sécurité et Environnement;Non
+538618;mardi 2 décembre 2025;mardi;14:15;15:45;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G2;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+538628;mardi 2 décembre 2025;mardi;16:00;17:30;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G2;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+538639;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle G1;TAZI Selma;GPH3G2;Recherche d'emploi et création d'entreprise E1;GPHM34E1;Cours;S6-Gestion de la Production en Habillement;Non
+538649;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle G1;TAZI Selma;GPH3G1;Recherche d'emploi et création d'entreprise E1;GPHM34E1;Cours;S6-Gestion de la Production en Habillement;Non
+538835;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Salle A19;RAJI Yossra;ITTI1G1;Thermodynamique;ITTIM114THE;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+538841;mardi 2 décembre 2025;mardi;10:15;11:45;01:30;1,5;Salle A19;RAJI Yossra;ITTI1G1;Thermodynamique;ITTIM114THE;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+538847;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle FC A16;IZIKKI Kenza;MPTH1G1;Économie Mondiale et Géopolitique Textile Habillement;MPTHM114EMTEX;Cours;S1-Master Management de Produit Textile-Habillement;Non
+538867;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle B5;HALOUI Mourad;MPTH2G1;Techniques de Vente;MPTHM236TV;Cours;S3-Master Management de Produit Textile-Habillement;Non
+538896;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A2;KHIYAR TOUFIK;CTM1G1;Communication en français;CTMM116COM;Cours;S1-Chimie et traitement des matériaux;Non
+538909;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A2;KHIYAR TOUFIK;ITTI1G1;Communication en français;ITTIM116COM;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+538932;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle FC A17;MOZHER Abdeslam;CTM1G1;Programmation Python 1;CTMM117PYTH;Cours;S1-Chimie et traitement des matériaux;Non
+539075;mardi 2 décembre 2025;mardi;08:30;11:30;03:00;3;G5;BOUKHDIR Khalid;IMS1G1;Programmation Python Avancée;IMSM124PRPYT;Cours;S2-Ingénieur Informatique et Management des systèmes;Non
+539174;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Salle D12;BADI Badreeddine;GPH1G2;Travail avec méthode E2;GPHM117E2;Cours;S1-Licence Gestion de la Production en Habillement;Non
+539177;mardi 2 décembre 2025;mardi;10:15;11:45;01:30;1,5;Salle D12;BADI Badreeddine;GPH1G1;Travail avec méthode E2;GPHM117E2;Cours;S1-Licence Gestion de la Production en Habillement;Non
+539187;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle D6;KHOUBBANE Hajar;GAS2G2;Anglais_S3;GASM235ANG;Cours;S3-Licence Gestion des achats et sourcing;Oui
+539206;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Amphithéâtre 6;SORDO Mohammed Said;BDM2G1;Gestion des Stocks et approvisionnement;GI_BDMM233GSA;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+539219;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Amphithéâtre 6;SORDO Mohammed Said;BDM2G2;Gestion des Stocks et approvisionnement;GI_BDMM233GSA;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+539338;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle FC A15;KADIRI Sidi Mohamed;ELOG1G1;Statistiques;ELOGM114STA;Cours;S1-Master E-Logistique;Non
+539344;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle FC A15;KADIRI Sidi Mohamed;ELOG1G1;Statistiques;ELOGM114STA;Cours;S1-Master E-Logistique;Non
+539376;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle A10;;LI3G1_B LI3G2_B;Certification WMS Speed;LILIM28WMSR;Cours;S5-GILIS5-Génie Industriel;Non
+539391;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle G3;DKHISSI Yahya;GPH2G1;Anglais_S3;GPHM234ANG;Cours;S3-Licence Gestion de la Production en Habillement;Non
+539415;mardi 2 décembre 2025;mardi;14:00;16:00;02:00;2;Salle B4;NAJIB Dalila;D&M2G1;Management of the Brand;MDMM2341MB;Cours;S3-Master Distribution et Merchandising;Non
+539564;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle A6;TAJOUNTE Latifa;CTM2G1;Chimie des polymères;CTMM235CPO;Cours;S3-Chimie et traitement des matériaux;Non
+539572;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle B6;ZERHOUNI Abdellah;HSE2G1;Entreprenariat et Leadership;HSE2COMP2;Cours;S3-Master Hygiène, Sécurité et Environnement;Non
+539669;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle A21;OUBELKASS Hicham;IMS3G1;Entreprise intégrée et étendue (ERP, APS, MES);IMS31ENT;Cours;S5-Informatique et Management des systèmes;Non
+539676;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Atelier ennoblissement: Teinture 2;ESSAKET Ilham;GPT2G2;Ennoblissement : Processus 1;GPTM237ENNP1;Cours;S3-Licence Gestion de la Production Textile;Non
+539680;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Atelier Tissage;EL BAKKALI Mhammed;EO2G1_A EO2G1_B;Textile Amont : Tissage;GI_EOSMM237TISS;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+539705;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle GS3;AHLAQQACH Mustapha;SL2G2_B SL2G2_C;Programmation en Nombres entiers;GI_SLSCMM246PNE;Cours;S4-SLSCMS4-Ingénieur Génie Industriel;Oui
+539711;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle GS3;AHLAQQACH Mustapha;SL2G1_A SL2G1_B;Programmation en Nombres entiers;GI_SLSCMM246PNE;Cours;S4-SLSCMS4-Ingénieur Génie Industriel;Oui
+539731;mardi 2 décembre 2025;mardi;08:30;10:00;01:30;1,5;Amphithéâtre 2;BAHASSINE Said;INGTCG3.1 INGTCG3.2;Programmation Python 1;GI_TCM117PYTH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539738;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Amphithéâtre 2;BAHASSINE Said;INGTCG4.1 INGTCG4.2;Programmation Python 1;GI_TCM117PYTH;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539775;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Amphithéâtre 4;AKEF Abdelilah;INGTCG3.1 INGTCG3.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539785;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Amphithéâtre 4;AKEF Abdelilah;INGTCG4.1 INGTCG4.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539799;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle GS3;TOUIL Achraf;EO2G2_B EO2G2_C;Machine Learning;GI_EOSMM232ML;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+539808;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle GS3;TOUIL Achraf;EO2G1_A EO2G1_B;Machine Learning;GI_EOSMM232ML;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+539871;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle A2;ELOUADI Sara;D&M1G1;Comptabilité générale;MDMM112COMP;Cours;S1-Master Distribution et Merchandising;Non
+539891;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A12;AMMOR Majida;GCL1G1;Exploitation de l’informatique E1;GCLM127INFE1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+539892;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A12;AMMOR Majida;GCL1G2;Exploitation de l’informatique E1;GCLM127INFE1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+539897;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle GS1- modélisme;ADAHA Khadija;DEH2G1;Réalisation des patrons de base pour enfant E1;DEHM233RPBEE1;Cours;S3-Licence Développement en Habillement;Non
+539902;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle  D1;TARBOUI Mohamed;DEH1G1;Travail avec méthode E1;DEHM117E1;Cours;S1-Licence Développement en Habillement;Non
+539903;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle  D1;TARBOUI Mohamed;DEH1G1;Travail avec méthode E1;DEHM117E1;Cours;S1-Licence Développement en Habillement;Non
+539905;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle Dessin;ABIA Nora;DEH1G1;Dessins Techniques E1;DEHM112E1;Cours;S1-Licence Développement en Habillement;Non
+539906;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle D7;LAMZAOUEK Hicham;GAS3G2;Les axes stratégiques du Management Achats E2;GASM30E2;Cours;S5-Gestion des achats et sourcing;Non
+539907;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle D7;LAMZAOUEK Hicham;GAS3G1;Les axes stratégiques du Management Achats E2;GASM30E2;Cours;S5-Gestion des achats et sourcing;Non
+539912;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A14;OUADERHMAN Tayeb;CTM1G1;Mathématique;CTMM115MATH;Cours;S1-Chimie et traitement des matériaux;Non
+539916;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle G2;ZAINE Abdelhadi;GPT2G1;Communication au travail;GPTM242CAT;Cours;S3-Licence Gestion de la Production Textile;Non
+539952;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle A24;MANIANI Abdelhadi;GAS1G2;Analyse du contexte de l’entreprise;GASM111ACE;Cours;S1-Licence Gestion des achats et sourcing;Non
+539953;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle A24;MANIANI Abdelhadi;GAS1G1;Analyse du contexte de l’entreprise;GASM111ACE;Cours;S1-Licence Gestion des achats et sourcing;Non
+539964;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Amphithéâtre 6;OUASSOU Siham;GPT3G1;Calcul de coût de production E2;GPTM27E2;Cours;S5-Gestion de la Production Textile;Non
+539965;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Amphithéâtre 6;OUASSOU Siham;GPT3G2;Calcul de coût de production E2;GPTM27E2;Cours;S5-Gestion de la Production Textile;Non
+540011;mardi 2 décembre 2025;mardi;14:00;15:30;01:30;1,5;Salle FC A16;MOZHER Abdeslam;ELOG1G1;Algorithmique et Programmation Python 2;ELOGM111PYT2;Cours;S1-Master E-Logistique;Non
+540012;mardi 2 décembre 2025;mardi;15:45;17:15;01:30;1,5;Salle FC A16;MOZHER Abdeslam;ELOG1G1;Algorithmique et Programmation Python 2;ELOGM111PYT2;Cours;S1-Master E-Logistique;Non
+540019;mardi 2 décembre 2025;mardi;12:30;14:00;01:30;1,5;Salle B3;MHAID Abdelhakim;ELOG2G1;Gestion des ressources humaines;ELOGM233RH;Cours;S3-Master E-Logistique;Non
+540026;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle B3;CHELHI Khadija;ELOG2G1;Machine Learning;ELOGM243BIML;Cours;S3-Master E-Logistique;Non
+540030;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Amphithéâtre 4;KROUMI Youssef;HSE1G1;Ergonomie;HSEM114ERG;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+540032;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle A6;NAJIB Dalila;D&M2G1;E commerce et E merchandising;MDMM236SI;Cours;S3-Master Distribution et Merchandising;Non
+540047;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;G5;ABDELHAMID Abdellah;IMS1G1;Électronique;IMSM111ELEC;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+540075;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle A22;NADI Ayoub;ITTI2G1;Chimie : fibres produits;ITTIM234CH;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+540112;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Amphithéâtre 3;LAAZIZ EL Hassan;GCL2G1 GCL2G2;Previsions de ventes E1;GCLM231PVE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+540114;mardi 2 décembre 2025;mardi;08:45;10:15;01:30;1,5;Salle A24;MABROUKI Charif;EO2G1_A EO2G1_B;Gestion de production;GI_EOSMM235GP;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+540118;mardi 2 décembre 2025;mardi;10:30;12:00;01:30;1,5;Salle A24;MABROUKI Charif;EO2G2_B EO2G2_C;Gestion de production;GI_EOSMM235GP;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+540160;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle A22;SOULHI Aziz;GAS2G2;Marketing des Achats E2;GASM243MA1;Cours;S4-Licence Gestion des achats et sourcing;Non
+540168;mardi 2 décembre 2025;mardi;14:00;17:00;03:00;3;Salle D4;SOULHI Aziz;GAS2G1;Marketing des Achats E2;GASM243MA1;Cours;S4-Licence Gestion des achats et sourcing;Non
+540176;mardi 2 décembre 2025;mardi;08:45;11:45;03:00;3;Salle A20;CHERKAOUI Omar;CTM2G1;Développement durable;CTMM241DD;Cours;S4-Chimie et traitement des matériaux;Non
+531856;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A3;ALOUAOUI Seloua;TH3G1;Techniques de négociation;THTHM34TEC;Cours;S5-GITHS5-Génie Industriel;Non
+531868;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A3;ALOUAOUI Seloua;TH3G2;Techniques de négociation;THTHM34TEC;Cours;S5-GITHS5-Génie Industriel;Non
+531972;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A4;BOUAOUALI Karim;TH3G2;Leadership;THTCM31LEA;Cours;S5-GITHS5-Génie Industriel;Non
+531983;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A4;BOUAOUALI Karim;TH3G1;Leadership;THTCM31LEA;Cours;S5-GITHS5-Génie Industriel;Non
+532026;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A3;BELLAFKIH Siham;TH3G1;Ressources Humaines;THTCM31RES;Cours;S5-GITHS5-Génie Industriel;Non
+532039;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A3;BELLAFKIH Siham;TH3G2;Ressources Humaines;THTCM31RES;Cours;S5-GITHS5-Génie Industriel;Non
+532052;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle GS4;LAMZAOUEK Hicham;TH3G2;Management des achats;THTHM34MAN;Cours;S5-GITHS5-Génie Industriel;Non
+532066;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle GS4;LAMZAOUEK Hicham;TH3G1;Management des achats;THTHM34MAN;Cours;S5-GITHS5-Génie Industriel;Non
+532343;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle FC A15;GUESSOUS Adil;LI3G2_C;Anglais;LITCM33ANG;Cours;S5-GILIS5-Génie Industriel;Non
+532418;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle FC A16;LAAZIZ EL Hassan;LI3G1_A LI3G1_B;Supply chain management;LILIM35SUP;Cours;S5-GILIS5-Génie Industriel;Non
+532430;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle FC A16;LAAZIZ EL Hassan;LI3G2_B LI3G2_C;Supply chain management;LILIM35SUP;Cours;S5-GILIS5-Génie Industriel;Non
+532540;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle D9;OUAZOURASSEN Jamal;GCL3G1;Communication en Espagnol;GCLM32;Cours;S5-Gestion de la Chaîne Logistique;Non
+532555;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle D9;OUAZOURASSEN Jamal;GCL3G2;Communication en Espagnol;GCLM32;Cours;S5-Gestion de la Chaîne Logistique;Non
+532599;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A9;CHELHI Khadija;GCL3G2;Base de Données;GCLM27E2;Cours;S5-Gestion de la Chaîne Logistique;Non
+532609;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A9;CHELHI Khadija;GCL3G1;Base de Données;GCLM27E2;Cours;S5-Gestion de la Chaîne Logistique;Non
+532794;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Salle D7;MORDANE Soumia;GAS3G1;Physique;GASM35PHY;Cours;S6-Gestion des achats et sourcing;Non
+532807;mercredi 3 décembre 2025;mercredi;16:00;17:30;01:30;1,5;Salle D7;MORDANE Soumia;GAS3G2;Physique;GASM35PHY;Cours;S6-Gestion des achats et sourcing;Non
+532903;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle D8;OUARRACHT Salah Eddine;GAS3G2;Communication en Espagnol;GASM27;Cours;S5-Gestion des achats et sourcing;Non
+532923;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle D8;OUARRACHT Salah Eddine;GAS3G1;Communication en Espagnol;GASM27;Cours;S5-Gestion des achats et sourcing;Non
+532936;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle A13;AIT EL ATTAR Hicham;IMS3G1;Pilotage et contrôle par Vision;IMS32PIL;Cours;S5-Informatique et Management des systèmes;Non
+532978;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle FC A15;GUESSOUS Adil;LI3G1_A;Anglais;LITCM33ANG;Cours;S5-GILIS5-Génie Industriel;Non
+533029;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle FC A15;ZERHOUNI Abdellah;LI3G1_A LI3G1_B;Entreprenariat;LITCM32ENT;Cours;S5-GILIS5-Génie Industriel;Non
+533040;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle FC A15;ZERHOUNI Abdellah;LI3G2_B LI3G2_C;Entreprenariat;LITCM32ENT;Cours;S5-GILIS5-Génie Industriel;Non
+533082;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle A8;ALOUAOUI Seloua;DEH3G1;Exigences technico-commerciales;DEHM30;Cours;S5-Développement en Habillement;Non
+533194;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A9;TOUIL Achraf;LI3G2_B LI3G2_C;Machine learning / BIG DATA;LILIM34BIG;Cours;S5-GILIS5-Génie Industriel;Non
+533204;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A9;TOUIL Achraf;LI3G1_A LI3G1_B;Machine learning / BIG DATA;LILIM34BIG;Cours;S5-GILIS5-Génie Industriel;Non
+533210;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle B3;BOUSFIHA Loubna;ELOG2G1;Fundamentals of supply Chain;ELOGM232FOSC;Cours;S3-Master E-Logistique;Non
+533258;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle G2;BRITEL Meriem;GPH3G2;Optimisation de la production E1;GPHM33E1;Cours;S6-Gestion de la Production en Habillement;Non
+533268;mercredi 3 décembre 2025;mercredi;14:15;17:15;03:00;3;Salle G2;BRITEL Meriem;GPH3G1;Optimisation de la production E1;GPHM33E1;Cours;S6-Gestion de la Production en Habillement;Non
+533943;mercredi 3 décembre 2025;mercredi;16:00;17:30;01:30;1,5;Salle G4;EL KABIL Rachid;GAS2G1;Physique E1;GASM232PHYE1;Cours;S3-Licence Gestion des achats et sourcing;Non
+533956;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Salle G4;EL KABIL Rachid;GAS2G2;Physique E1;GASM232PHYE1;Cours;S3-Licence Gestion des achats et sourcing;Non
+533969;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle  D1;MITRAB Abdellatif;GAS2G2;Les fondamentaux achats;GASM234FA;Cours;S3-Licence Gestion des achats et sourcing;Non
+533984;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle  D1;MITRAB Abdellatif;GAS2G1;Les fondamentaux achats;GASM234FA;Cours;S3-Licence Gestion des achats et sourcing;Non
+533995;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Salle  D1;BOUYAGROUMNI Jamal;GAS2G1;Mathématiques;GASM232MATH;Cours;S3-Licence Gestion des achats et sourcing;Non
+534007;mercredi 3 décembre 2025;mercredi;16:00;17:30;01:30;1,5;Salle  D1;BOUYAGROUMNI Jamal;GAS2G2;Mathématiques;GASM232MATH;Cours;S3-Licence Gestion des achats et sourcing;Non
+534073;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle G3;ACHTAICH Naceur;GCL2G2;Mathématiques;GCLM247MATH;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534093;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle G3;ACHTAICH Naceur;GCL2G1;Mathématiques;GCLM247MATH;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534247;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle D2;AZHAR Rachid;GPH2G2;Espagnol_S3;GPHM234ESP;Cours;S3-Licence Gestion de la Production en Habillement;Non
+534258;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle D2;AZHAR Rachid;GPH2G1;Espagnol_S3;GPHM234ESP;Cours;S3-Licence Gestion de la Production en Habillement;Non
+534371;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle D2;BOUYAGROUMNI Jamal;GPH2G2;Mathématiques;GPHM241MATH;Cours;S4-Licence Gestion de la Production en Habillement;Non
+534391;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle D2;BOUYAGROUMNI Jamal;GPH2G1;Mathématiques;GPHM241MATH;Cours;S4-Licence Gestion de la Production en Habillement;Non
+534411;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle G3;BENKIRANE Karim;GPH2G2;Physique E1;GPHM241PHYE1;Cours;S4-Licence Gestion de la Production en Habillement;Non
+534422;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle G3;BENKIRANE Karim;GPH2G1;Physique E1;GPHM241PHYE1;Cours;S4-Licence Gestion de la Production en Habillement;Non
+534593;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle D6;ADMANT Ahmed;GCL2G1;Les outils logistiques E1;GCLM236OLE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534607;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle D6;ADMANT Ahmed;GCL2G2;Les outils logistiques E1;GCLM236OLE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+535016;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle FC A17;RHARBAOUI Nadia;BDM2G1;Communication_S4;GI_BDMM246FR;Cours;S4-BDMS4-Ingénieur Génie Industriel;Non
+535029;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle FC A17;RHARBAOUI Nadia;BDM2G2;Communication_S4;GI_BDMM246FR;Cours;S4-BDMS4-Ingénieur Génie Industriel;Non
+535162;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle GS3;OUBAD Said;EO2G1_A EO2G1_B;Espagnol_S3;GI_EOSMM236ESP;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+535187;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle GS3;OUBAD Said;EO2G2_B EO2G2_C;Espagnol_S3;GI_EOSMM236ESP;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+535212;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A4;MERS Soufiane;EO2G2_B EO2G2_C;Anglais_S3;GI_EOSMM236ANG;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+535237;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A4;MERS Soufiane;EO2G1_A EO2G1_B;Anglais_S3;GI_EOSMM236ANG;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+535741;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A1;BOUZIANE Houssin;HSE1G1;Anglais_S1;HSEM117ANG;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+535767;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A1;BOUZIANE Houssin;MPTH1G1;Anglais_S1;MPTHM117ANG;Cours;S1-Master Management de Produit Textile-Habillement;Non
+535793;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A14;CHEMSI Ghizlane;HSE1G1;Study et Life Skills;HSEM116SOFT;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+535870;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A14;CHEMSI Ghizlane;MPTH1G1;Study et Life Skills;MPTHM115SOFT;Cours;S1-Master Management de Produit Textile-Habillement;Non
+535961;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Amphithéâtre 5;LAHRACHE Sanaa;D&M1G1;Initiation au métier du Distributeur/ Merchandiseur;MDMM115INDI;Cours;S1-Master Distribution et Merchandising;Non
+536001;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A21;BEN MANSOUR Nabil;MPTH1G1;Marketing de la mode;MPTHM116MKT;Cours;S1-Master Management de Produit Textile-Habillement;Non
+536264;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle D11;BENNAR Abdelkrim;DEH1G1;Mathématique;DEHM115MATH;Cours;S1-Licence Développement en Habillement;Non
+536312;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Salle D11;AKEF Abdelilah;DEH1G1;Physique E1;DEHM115PHYE1;Cours;S1-Licence Développement en Habillement;Non
+536329;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Salle D12;EL KABIL Rachid;GPH1G1;Physique E1;GPHM122PHYE1;Cours;S2-Licence Gestion de la Production en Habillement;Non
+536342;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle D12;EL KABIL Rachid;GPH1G2;Physique E1;GPHM122PHYE1;Cours;S2-Licence Gestion de la Production en Habillement;Non
+536355;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Salle D6;HILAL Mustapha;GPH1G2;Espagnol;GPHM116ESPS1;Cours;S2-Licence Gestion de la Production en Habillement;Non
+536368;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle D6;HILAL Mustapha;GPH1G1;Espagnol;GPHM116ESPS1;Cours;S2-Licence Gestion de la Production en Habillement;Non
+536381;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle D3;BENNAR Abdelkrim;GPH1G1;Mathématique;GPHM122MATH;Cours;S2-Licence Gestion de la Production en Habillement;Non
+536401;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle D3;BENNAR Abdelkrim;GPH1G2;Mathématique;GPHM122MATH;Cours;S2-Licence Gestion de la Production en Habillement;Non
+536421;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle D8;TARBOUI Mohamed;GPH1G2;Travail avec méthode E1;GPHM117E1;Cours;S1-Licence Gestion de la Production en Habillement;Non
+536434;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle D8;TARBOUI Mohamed;GPH1G1;Travail avec méthode E1;GPHM117E1;Cours;S1-Licence Gestion de la Production en Habillement;Non
+536615;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle D11;EL AASRI Rachid;GCL1G2;Anglais;GCLM116ANGS1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+536628;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle D11;EL AASRI Rachid;GCL1G1;Anglais;GCLM116ANGS1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+537263;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Salle A23;EL AASRI Rachid;GAS1G1;Anglais;GASM116ANGS1;Cours;S2-Licence Gestion des achats et sourcing;Non
+537276;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle A23;EL AASRI Rachid;GAS1G2;Anglais;GASM116ANGS1;Cours;S2-Licence Gestion des achats et sourcing;Non
+537351;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle A24;AKEF Abdelilah;GAS1G1;Physique E2;GASM115PHYSE2;Cours;S1-Licence Gestion des achats et sourcing;Non
+537362;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A24;AKEF Abdelilah;GAS1G2;Physique E2;GASM115PHYSE2;Cours;S1-Licence Gestion des achats et sourcing;Non
+537484;mercredi 3 décembre 2025;mercredi;08:30;12:30;04:00;4;Salle A13;BENHRA Jamal;IMS3G1;Supply Chain Management (SCM);IMS31SUP;Cours;S5-Informatique et Management des systèmes;Non
+537494;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Salle A5;HOUMADI Noura;INGTCG11 INGTCG1.1;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537507;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle A5;HOUMADI Noura;INGTCG12 INGTCG1.2;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537520;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Salle A5;HOUMADI Noura;INGTCG21 INGTCG2.1;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537533;mercredi 3 décembre 2025;mercredi;16:00;17:30;01:30;1,5;Salle A5;HOUMADI Noura;INGTCG22 INGTCG2.2;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537624;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Salle A22;OUALI Hicham;INGTCG22 INGTCG2.2;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537637;mercredi 3 décembre 2025;mercredi;16:00;17:30;01:30;1,5;Salle A22;OUALI Hicham;INGTCG21 INGTCG2.1;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537843;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Amphithéâtre 1;CHAMLAL Hasna;INGTCG3.1 INGTCG3.2;Statistique appliquée;GI_TCM114STAT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537853;mercredi 3 décembre 2025;mercredi;16:00;17:30;01:30;1,5;Amphithéâtre 1;CHAMLAL Hasna;INGTCG4.1 INGTCG4.2;Statistique appliquée;GI_TCM114STAT;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537895;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Amphithéâtre 2;AILANE Abdellah;INGTCG4.1 INGTCG4.2;Informatique Industriel /API;GI_TCM113INFI;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537908;mercredi 3 décembre 2025;mercredi;16:00;17:30;01:30;1,5;Amphithéâtre 2;AILANE Abdellah;INGTCG3.1 INGTCG3.2;Informatique Industriel /API;GI_TCM113INFI;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538275;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle GS3;TASSAFT Rachid;SL2G1_A SL2G1_B;Anglais_S3;GI_SLSCMM236ANG;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+538286;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle GS3;TASSAFT Rachid;SL2G2_B SL2G2_C;Anglais_S3;GI_SLSCMM236ANG;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+538315;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle GS4;HLYAL Mustapha;SL2G2_B SL2G2_C;Gestion des opérations de production;GI_SLSCMM243GOP;Cours;S4-SLSCMS4-Ingénieur Génie Industriel;Non
+538327;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle GS4;HLYAL Mustapha;SL2G1_A SL2G1_B;Gestion des opérations de production;GI_SLSCMM243GOP;Cours;S4-SLSCMS4-Ingénieur Génie Industriel;Non
+538403;mercredi 3 décembre 2025;mercredi;14:15;17:15;03:00;3;Salle A8;ARFI Hassan;GAS1G1;Exploitation de l’informatique;GASM125INFO;Cours;S2-Licence Gestion des achats et sourcing;Non
+538594;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A14;DOUHAL Abdeslam;ITTI2G1;Fibres et Matière technique;ITTIM231FM;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+538688;mercredi 3 décembre 2025;mercredi;08:30;11:30;03:00;3;Atelier Filature;AAZOU Nabil;GPT1G1;Mise en oeuvre des opérations de filature 1 : Processus;GPTM114FIL;Cours;S1-Licence Gestion de la Production Textile;Non
+538742;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A20;CHADLI Mounir;ELOG1G1;Logistique Amont;ELOGM112LAM;Cours;S1-Master E-Logistique;Non
+538748;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A20;CHADLI Mounir;ELOG1G1;Logistique Amont;ELOGM112LAM;Cours;S1-Master E-Logistique;Non
+538946;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle D7;AMRI Chakib;GAS3G1;Sélection des fournisseurs;GASM32;Cours;S5-Gestion des achats et sourcing;Non
+538953;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle D7;AMRI Chakib;GAS3G2;Sélection des fournisseurs;GASM32;Cours;S5-Gestion des achats et sourcing;Non
+538990;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A18;BENERRAOUI Abderrahman;CP3G1 CP3G2;Droit commercial;CPTCM32DRO;Cours;S5-GICPS5-Génie Industriel;Non
+538995;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A18;BENERRAOUI Abderrahman;CP3G1 CP3G2;Droit commercial;CPTCM32DRO;Cours;S5-GICPS5-Génie Industriel;Non
+539116;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A2;OUAZOURASSEN Jamal;ELOG1G1;Espagnol_S1;ELOGM116ESP;Cours;S1-Master E-Logistique;Non
+539136;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle B3;LMARIOUH Jamal;ELOG2G1;WMS;ELOGM231WMS;Cours;S3-Master E-Logistique;Non
+539163;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle B4;HALOUI Mourad;D&M2G1;Gestion de la force de vente;MDMM232GFV;Cours;S3-Master Distribution et Merchandising;Non
+539171;mercredi 3 décembre 2025;mercredi;08:30;11:30;03:00;3;Salle A7;ARFI Hassan;ITTI1G1;Programmation Python 1;ITTIM117PYTH;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+539254;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle A6;LAKHMIRI Rajae;CTM2G1;Chimie Organique Industrielle;CTMM234COIGF;Cours;S3-Chimie et traitement des matériaux;Non
+539264;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle A18;BENAYAD Mohamed;IMS2G1;Économie;IMSM234ECO;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+539289;mercredi 3 décembre 2025;mercredi;08:30;11:30;03:00;3;G5;ES SEBAIY Mohammed;IMS1G1;Statistiques Avancées et Apprentissage Automatique;IMSM113STA;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+539307;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle FC A16;BENAYAD Mohamed;D&M1G1;Organisation et gestion des entreprises;MDMM112ORGA;Cours;S1-Master Distribution et Merchandising;Non
+539417;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle B5;IZIKKI Kenza;MPTH2G1;Management du cycle de vie de produit;MPTHM233MCV;Cours;S3-Master Management de Produit Textile-Habillement;Non
+539435;mercredi 3 décembre 2025;mercredi;08:30;11:30;03:00;3;Salle A22;YOUBI Boubaker;CTM1G1;Cristallographie;CTMM113CRI;Cours;S1-Chimie et traitement des matériaux;Non
+539439;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle B4;LAHRACHE Sanaa;D&M2G1;Création  et mise en œuvre d’un concept Magasin;MDMM234CCM;Cours;S3-Master Distribution et Merchandising;Non
+539503;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle G1;KHOUBBANE Hajar;DEH2G1;Anglais_S3;DEHM234ANG;Cours;S3-Licence Développement en Habillement;Non
+539627;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A14;DOUHAL Abdeslam;ITTI2G1;Fibres et Matière technique;ITTIM231FM;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+539632;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Métrologie;BENYOUSSIF Youssef;ITTI1G1;Métrologie 1;ITTIM113MET;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+539678;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Atelier ennoblissement: Teinture 2;ESSAKET Ilham;GPT2G1;Ennoblissement : Processus 1;GPTM237ENNP1;Cours;S3-Licence Gestion de la Production Textile;Non
+539685;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Atelier Tissage;EL BAKKALI Mhammed;EO2G2_B EO2G2_C;Textile Amont : Tissage;GI_EOSMM237TISS;Cours;S3-EOSMS3-Ingénieur Génie Industriel;Non
+539719;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Amphithéâtre 2;ABDELHAMID Abdellah;INGTCG4.1 INGTCG4.2;Electronique Appliquée;GI_TCM113ELEC;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539725;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Amphithéâtre 2;ABDELHAMID Abdellah;INGTCG3.1 INGTCG3.2;Electronique Appliquée;GI_TCM113ELEC;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539844;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G2;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+539846;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G2;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+539852;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Amphithéâtre 5;LAHRACHE Sanaa;D&M1G1;Initiation au métier du Distributeur/ Merchandiseur;MDMM115INDI;Cours;S1-Master Distribution et Merchandising;Non
+539856;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle A6;LAKHMIRI Rajae;CTM2G1;Chimie Organique Industrielle;CTMM234COIGF;Cours;S3-Chimie et traitement des matériaux;Non
+539866;mercredi 3 décembre 2025;mercredi;14:30;16:00;01:30;1,5;Amphithéâtre 5;AAZOU Nabil;GPT1G1 GPT1G2;Mise en oeuvre des opérations de filature 1 : Processus;GPTM114FIL;Cours;S1-Licence Gestion de la Production Textile;Non
+539867;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Atelier Tissage;MESNAOUI Redouane;GPT1G2;Mise en œuvre des opérations de tissage 1 : Processus E1;GPTM111TISSE1;Cours;S1-Licence Gestion de la Production Textile;Non
+539868;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Atelier Tissage;MESNAOUI Redouane;GPT1G2;Mise en œuvre des opérations de tissage 1 : Processus E1;GPTM111TISSE1;Cours;S1-Licence Gestion de la Production Textile;Non
+539869;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle A21;NADI Ayoub;CTM1G1;Atomistique;CTMM112ATO;Cours;S1-Chimie et traitement des matériaux;Non
+539873;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Atelier TP électronique et électrotechnique;BENATIK AbdellahDERRI Mounir;IMS1G1;Électrotechnique;IMSM111ETECH;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+539893;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A12;AMMOR Majida;GCL1G1;Exploitation de l’informatique E1;GCLM127INFE1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+539894;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A12;AMMOR Majida;GCL1G2;Exploitation de l’informatique E1;GCLM127INFE1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+539898;mercredi 3 décembre 2025;mercredi;09:00;12:00;03:00;3;Salle GS1- modélisme;ADAHA Khadija;DEH2G1;Réalisation des patrons de base pour enfant E1;DEHM233RPBEE1;Cours;S3-Licence Développement en Habillement;Non
+539904;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Atelier 2 confection;OUCHEN Essaid Mohamed;DEH1G1;Développement et transformation des patrons pour femmes E1;DEHM111E1;Cours;S1-Licence Développement en Habillement;Non
+539922;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle G4;SOULHI Aziz;GPT2G1;Gestion approvisionnement et stock;GPTM235GAS;Cours;S3-Licence Gestion de la Production Textile;Non
+539925;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle D9;SOULHI Aziz;GPT2G2;Gestion approvisionnement et stock;GPTM235GAS;Cours;S3-Licence Gestion de la Production Textile;Non
+539934;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle D10;MOUATAKIF Imad;GCL2G2;Les outils logistiques E1;GCLM236OLE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+539940;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle D10;MOUATAKIF Imad;GCL2G1;Les outils logistiques E1;GCLM236OLE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+539954;mercredi 3 décembre 2025;mercredi;08:30;10:00;01:30;1,5;Salle A19;MANIANI Abdelhadi;GCL1G1;Analyse du contexte de l’entreprise;GCLM113ACE;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+539955;mercredi 3 décembre 2025;mercredi;10:15;11:45;01:30;1,5;Salle A19;MANIANI Abdelhadi;GCL1G2;Analyse du contexte de l’entreprise;GCLM113ACE;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+539956;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A1;TAZI Selma;GPT3G2;Recherche d'emploi et création d'entreprise E1;GPTM35E1;Cours;S6-Gestion de la Production Textile;Non
+539958;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A1;TAZI Selma;GPT3G2;Recherche d'emploi et création d'entreprise E1;GPTM35E1;Cours;S6-Gestion de la Production Textile;Non
+539978;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle D4;ELOUALI Mustapha;GPT3G1;Supervision d'une production 2 : Suivi de Production;GPTM33;Cours;S5-Gestion de la Production Textile;Non
+539987;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle D4;ELOUALI Mustapha;GPT3G1;Supervision d'une production 2 : Suivi de Production;GPTM33;Cours;S5-Gestion de la Production Textile;Non
+540028;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle D3;SIARI Abdellah;GPH3G1;Coordination de l'expédition E2;GPHM27E2;Cours;S5-Gestion de la Production en Habillement;Non
+540039;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A21;BEN MANSOUR Nabil;MPTH1G1;Marketing de la mode;MPTHM116MKT;Cours;S1-Master Management de Produit Textile-Habillement;Non
+540060;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Amphithéâtre 6;BELRHITI ALAOUI Amine;CP3G1 CP3G2;Commerce International;CPCPM34COM;Cours;S5-GICPS5-Génie Industriel;Non
+540083;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Salle B6;CHABAB Soumia;HSE2G1;Management QSE;HSEM232MGSE;Cours;S3-Master Hygiène, Sécurité et Environnement;Non
+540110;mercredi 3 décembre 2025;mercredi;14:15;15:45;01:30;1,5;Amphithéâtre 4;KROUMI Youssef;GPT3G1 GPT3G2;Optimisation de la production 2 : Recherche de solutions;GPTM30E2;Cours;S5-Gestion de la Production Textile;Non
+540128;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Amphithéâtre 4;TOUIL Achraf;SL2G1_A SL2G1_B;Machine Learning;GI_SLSCMM232ML;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+540129;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Amphithéâtre 4;TOUIL Achraf;SL2G2_B SL2G2_C;Machine Learning;GI_SLSCMM232ML;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+540130;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle D10;MABROUKI Charif;SL2G2_B SL2G2_C;Organisation et optimisation d’un poste du travail;GI_SLSCMM243OOPT;Cours;S4-SLSCMS4-Ingénieur Génie Industriel;Non
+540133;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle D10;MABROUKI Charif;SL2G1_A SL2G1_B;Organisation et optimisation d’un poste du travail;GI_SLSCMM243OOPT;Cours;S4-SLSCMS4-Ingénieur Génie Industriel;Non
+540136;mercredi 3 décembre 2025;mercredi;08:45;11:45;03:00;3;Atelier Ennoblissement: Délavage;ESSAKET Ilham;BDM2G2;Textile Aval : Ennoblissement;GI_BDMM237ENN;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+540138;mercredi 3 décembre 2025;mercredi;14:00;15:30;01:30;1,5;Salle A19;SERROU Driss;BDM2G2;Management de la maintenance / TPM;GI_BDMM231TPM;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+540139;mercredi 3 décembre 2025;mercredi;15:45;17:15;01:30;1,5;Salle A19;SERROU Driss;BDM2G1;Management de la maintenance / TPM;GI_BDMM231TPM;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+540140;mercredi 3 décembre 2025;mercredi;14:00;17:00;03:00;3;Salle A23;CHERKAOUI Omar;ITTI2G1;Développement Durable /Efficacité énergétique;ITTIM233DD;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+540154;mercredi 3 décembre 2025;mercredi;08:45;10:15;01:30;1,5;Salle A2;FILALI EL GARCH Faiçal;HSE1G1;Dangers inhérents à l’opérateur humain et au milieu de travail;HSEM114DIOH;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+540157;mercredi 3 décembre 2025;mercredi;10:30;12:00;01:30;1,5;Salle A2;FILALI EL GARCH Faiçal;HSE1G1;Dangers inhérents à l’opérateur humain et au milieu de travail;HSEM114DIOH;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+532134;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle A4;BENERRAOUI Abderrahman;TH3G2;Droit commercial;THTCM32DRO;Cours;S5-GITHS5-Génie Industriel;Non
+532144;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle A4;BENERRAOUI Abderrahman;TH3G1;Droit commercial;THTCM32DRO;Cours;S5-GITHS5-Génie Industriel;Oui
+532206;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle A5;BOUAOUALI Karim;CP3G1 CP3G2;Leadership;CPTCM31LEA;Cours;S5-GICPS5-Génie Industriel;Non
+532217;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle A5;BELLAFKIH Siham;CP3G1 CP3G2;Ressources Humaines;CPTCM31RES;Cours;S5-GICPS5-Génie Industriel;Non
+532620;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle D9;IDRISSI MOUJIB Salwa;GCL3G1;Recherche d'emploi et création d'entreprise E3;GCLM34E3;Cours;S6-Gestion de la Chaîne Logistique;Non
+532633;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle D9;IDRISSI MOUJIB Salwa;GCL3G2;Recherche d'emploi et création d'entreprise E3;GCLM34E3;Cours;S6-Gestion de la Chaîne Logistique;Non
+532646;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle D10;HAMDAOUI Abdellah;GCL3G2;Physique;GCLM35PHY;Cours;S6-Gestion de la Chaîne Logistique;Non
+532658;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle D10;HAMDAOUI Abdellah;GCL3G1;Physique;GCLM35PHY;Cours;S6-Gestion de la Chaîne Logistique;Non
+532670;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle A24;KOUCHIH Abdelouahid;GCL3G1;Coûts de revient E1;GCLM31E1;Cours;S5-Gestion de la Chaîne Logistique;Non
+532685;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle A24;KOUCHIH Abdelouahid;GCL3G2;Coûts de revient E1;GCLM31E1;Cours;S5-Gestion de la Chaîne Logistique;Non
+532873;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle D8;ABOUEL KHEIR Imane;GAS3G2;Mathématiques;GASM35MAT;Cours;S6-Gestion des achats et sourcing;Non
+532885;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle D8;ABOUEL KHEIR Imane;GAS3G1;Mathématiques;GASM35MAT;Cours;S6-Gestion des achats et sourcing;Non
+533047;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle FC A16;AASSOUL Abderrahim;LI3G2_B LI3G2_C;Droit commercial;LITCM32DRO;Cours;S5-GILIS5-Génie Industriel;Non
+533057;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle FC A16;AASSOUL Abderrahim;LI3G1_A LI3G1_B;Droit commercial;LITCM32DRO;Cours;S5-GILIS5-Génie Industriel;Non
+533143;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle Dessin;ABIA Nora;DEH3G1;Réalisation d'une collection de vêtements 1 : Patronages;DEHM31;Cours;S5-Développement en Habillement;Non
+533159;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle G4;HAMDAOUI Abdellah;DEH3G1;Physique;DEHM35PHY;Cours;S6-Développement en Habillement;Non
+533225;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle FC A15;MOZHER Abdeslam;LI3G1_A LI3G1_B;E-Commerce;LILIM29E-C;Cours;S5-GILIS5-Génie Industriel;Non
+533237;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle FC A15;MOZHER Abdeslam;LI3G2_B LI3G2_C;E-Commerce;LILIM29E-C;Cours;S5-GILIS5-Génie Industriel;Non
+533496;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle D2;AZHAR Rachid;GPH3G1;Espagnol_S5;GPHMCESPS5;Cours;S5-Gestion de la Production en Habillement;Non
+533506;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle D2;AZHAR Rachid;GPH3G2;Espagnol_S5;GPHMCESPS5;Cours;S5-Gestion de la Production en Habillement;Non
+533725;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle D3;AZHAR Rachid;GPT3G2;Espagnol_S5;GPTM16ESPS5;Cours;S5-Gestion de la Production Textile;Non
+533735;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle D3;AZHAR Rachid;GPT3G1;Espagnol_S5;GPTM16ESPS5;Cours;S5-Gestion de la Production Textile;Non
+533778;jeudi 4 décembre 2025;jeudi;14:15;17:15;03:00;3;Salle D7;DJOUDI Fatna;GAS3G2;Évaluation de la performance des fournisseurs;GASM28;Cours;S5-Gestion des achats et sourcing;Non
+533868;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle G1;BOUYAGROUMNI Jamal;DEH2G1;Mathématiques;DEHM235MATH;Cours;S3-Licence Développement en Habillement;Non
+534181;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle G2;EL KABIL Rachid;GCL2G2;Physique E1;GCLM247PHYE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534194;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle G2;EL KABIL Rachid;GCL2G1;Physique E1;GCLM247PHYE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534290;jeudi 4 décembre 2025;jeudi;14:15;17:15;03:00;3;Salle D8;BRICHA Saad;GAS3G1;Négociation des offres retenues;GASM31;Cours;S5-Gestion des achats et sourcing;Non
+534617;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle D6;BOUYAGROUMNI Jamal;GPT2G1;Mathématiques;GPTM246MATH;Cours;S4-Licence Gestion de la Production Textile;Non
+534629;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle D6;BOUYAGROUMNI Jamal;GPT2G2;Mathématiques;GPTM246MATH;Cours;S4-Licence Gestion de la Production Textile;Non
+534645;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle D4;BENKIRANE Karim;GPT2G2;Physique E1;GPTM246PHYE1;Cours;S4-Licence Gestion de la Production Textile;Non
+534657;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle D4;BENKIRANE Karim;GPT2G1;Physique E1;GPTM246PHYE1;Cours;S4-Licence Gestion de la Production Textile;Non
+534805;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle A14;ZAHER Aziz;IMS2G1;Anglais_S3;IMSM233ANG;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+534868;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle A6;RHARBAOUI Nadia;CTM2G1;Communication;CTMM247COM;Cours;S4-Chimie et traitement des matériaux;Non
+535461;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle FC A15;OUARRACHT Salah Eddine;LI3G1_A LI3G1_B;Espagnol;LITCM33ESP;Cours;S5-GILIS5-Génie Industriel;Non
+535476;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle FC A15;OUARRACHT Salah Eddine;LI3G2_B LI3G2_C;Espagnol;LITCM33ESP;Cours;S5-GILIS5-Génie Industriel;Non
+535658;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle D11;FRID Abdelouahed;GPH2G2;Assurance qualite;GPHM235AQ;Cours;S3-Licence Gestion de la Production en Habillement;Non
+535935;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle A20;BELRHITI ALAOUI Amine;D&M1G1;Commerce international & Techniques imports et exports;MDMM114CI;Cours;S1-Master Distribution et Merchandising;Non
+535945;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle A20;BELRHITI ALAOUI Amine;D&M1G1;Commerce international & Techniques imports et exports;MDMM114CI;Cours;S1-Master Distribution et Merchandising;Non
+536757;jeudi 4 décembre 2025;jeudi;14:15;17:15;03:00;3;Salle Dessin;OUNASSAR Saadia;GPH1G1;Analyse de patrons;GPHM112APA;Cours;S1-Licence Gestion de la Production en Habillement;Non
+536791;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle D6;EL KABIL Rachid;GPT1G1;Physique E1;GPTM113PHYE1;Cours;S1-Licence Gestion de la Production Textile;Non
+536803;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle D6;EL KABIL Rachid;GPT1G2;Physique E1;GPTM113PHYE1;Cours;S1-Licence Gestion de la Production Textile;Non
+536883;jeudi 4 décembre 2025;jeudi;08:30;10:00;01:30;1,5;Salle D12;ACHTAICH Naceur;GCL1G2;Mathématiques;GCLM115MATH;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536903;jeudi 4 décembre 2025;jeudi;10:15;11:45;01:30;1,5;Salle D12;ACHTAICH Naceur;GCL1G1;Mathématiques;GCLM115MATH;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536923;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle D9;SERGHINI Abdelhamid;GCL1G1;Analyse de procédés de fabrication : Poste de travail;GCLM112APO;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536938;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle D9;SERGHINI Abdelhamid;GCL1G2;Analyse de procédés de fabrication : Poste de travail;GCLM112APO;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536952;jeudi 4 décembre 2025;jeudi;10:15;11:45;01:30;1,5;Salle A18;HODAIBI Rachid;GCL1G2;Analyse de procédés de fabrication : Processus;GCLM111APR;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536969;jeudi 4 décembre 2025;jeudi;08:30;10:00;01:30;1,5;Salle A18;HODAIBI Rachid;GCL1G1;Analyse de procédés de fabrication : Processus;GCLM111APR;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+536987;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle D10;HILAL Mustapha;GCL1G2;Espagnol;GCLM116ESPS1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+537000;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle D10;HILAL Mustapha;GCL1G1;Espagnol;GCLM116ESPS1;Cours;S2-Licence Gestion de la Chaîne Logistique;Non
+537135;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle D12;ABOUEL KHEIR Imane;GAS1G1;Mathématique;GASM115MATH;Cours;S1-Licence Gestion des achats et sourcing;Non
+537146;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle D12;ABOUEL KHEIR Imane;GAS1G2;Mathématique;GASM115MATH;Cours;S1-Licence Gestion des achats et sourcing;Non
+537183;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle A2;TARBOUI Mohamed;GAS1G1;Travail avec méthode E1;GASM117MEE1;Cours;S1-Licence Gestion des achats et sourcing;Non
+537196;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle A2;TARBOUI Mohamed;GAS1G2;Travail avec méthode E1;GASM117MEE1;Cours;S1-Licence Gestion des achats et sourcing;Non
+537209;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle A23;HODAIBI Rachid;GAS1G2;Analyse des produits et des processus;GASM112APP;Cours;S1-Licence Gestion des achats et sourcing;Non
+537222;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle A23;HODAIBI Rachid;GAS1G1;Analyse des produits et des processus;GASM112APP;Cours;S1-Licence Gestion des achats et sourcing;Non
+537426;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle A19;DKHISSI Yahya;ELOG1G1;Anglais_S1;ELOGM116ANG;Cours;S1-Master E-Logistique;Non
+537442;jeudi 4 décembre 2025;jeudi;08:30;11:30;03:00;3;Salle A13;ZAINE Abdelhadi;GAS2G1;Communication au travail;GASM247CT;Cours;S3-Licence Gestion des achats et sourcing;Non
+537450;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle A13;ZAINE Abdelhadi;GAS2G2;Communication au travail;GASM247CT;Cours;S3-Licence Gestion des achats et sourcing;Non
+537546;jeudi 4 décembre 2025;jeudi;08:30;10:00;01:30;1,5;Salle A1;HOUMADI Noura;INGTCG42 INGTCG3.1;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537559;jeudi 4 décembre 2025;jeudi;10:15;11:45;01:30;1,5;Salle A1;HOUMADI Noura;INGTCG41 INGTCG3.2;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537572;jeudi 4 décembre 2025;jeudi;14:15;15:45;01:30;1,5;Salle A1;HOUMADI Noura;INGTCG31 INGTCG4.1;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537585;jeudi 4 décembre 2025;jeudi;16:00;17:30;01:30;1,5;Salle A1;HOUMADI Noura;INGTCG32 INGTCG4.2;Communication en français;GI_TCM116COM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537598;jeudi 4 décembre 2025;jeudi;08:30;10:00;01:30;1,5;Salle A24;OUALI Hicham;INGTCG11 INGTCG1.1;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537611;jeudi 4 décembre 2025;jeudi;10:15;11:45;01:30;1,5;Salle A24;OUALI Hicham;INGTCG12 INGTCG1.2;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537663;jeudi 4 décembre 2025;jeudi;08:30;10:00;01:30;1,5;Salle FC A17;BENTAHAR Mohammed;INGTCG41 INGTCG4.1;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537676;jeudi 4 décembre 2025;jeudi;10:15;11:45;01:30;1,5;Salle FC A17;BENTAHAR Mohammed;INGTCG42 INGTCG4.2;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538234;jeudi 4 décembre 2025;jeudi;16:00;17:30;01:30;1,5;Amphithéâtre 2;ABDELHAMID Abdellah;INGTCG1.1 INGTCG1.2;Electronique Appliquée;GI_TCM113ELEC;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538245;jeudi 4 décembre 2025;jeudi;14:15;15:45;01:30;1,5;Amphithéâtre 2;ABDELHAMID Abdellah;INGTCG2.1 INGTCG2.2;Electronique Appliquée;GI_TCM113ELEC;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538297;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle GS3;BOUSFIHA Loubna;SL2G2_B SL2G2_C;Gestion de production;GI_SLSCMM235GP;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+538306;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle GS3;BOUSFIHA Loubna;SL2G1_A SL2G1_B;Gestion de production;GI_SLSCMM235GP;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+538342;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle FC A16;AIT JAAD Jamal;GPH2G1;Gestion qualite produit;GPHM232GQP;Cours;S3-Licence Gestion de la Production en Habillement;Non
+538353;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle A6;TASSAFT Rachid;CTM2G1;Anglais;CTMM232ANG;Cours;S3-Chimie et traitement des matériaux;Non
+538367;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;G5;TASSAFT Rachid;IMS1G1;Anglais_S1;IMSM117ANG;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+538456;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle A4;MORDANE Soumia;GPH3G2;Physique;GPHM35PHY;Cours;S6-Gestion de la Production en Habillement;Non
+538466;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle A4;MORDANE Soumia;GPH3G1;Physique;GPHM35PHY;Cours;S6-Gestion de la Production en Habillement;Non
+538484;jeudi 4 décembre 2025;jeudi;08:30;10:00;01:30;1,5;Atelier ennoblissement: Teinture 2;ELKHAOUDI Mustapha;GPT1G1;Vérification de la qualité de la matière E1;GPTM112E1;Cours;S1-Licence Gestion de la Production Textile;Non
+538492;jeudi 4 décembre 2025;jeudi;10:15;11:45;01:30;1,5;Atelier ennoblissement: Teinture 2;ELKHAOUDI Mustapha;GPT1G1;Vérification de la qualité de la matière E1;GPTM112E1;Cours;S1-Licence Gestion de la Production Textile;Non
+538518;jeudi 4 décembre 2025;jeudi;08:30;11:30;03:00;3;Salle A3;EL RHAZ Firdawss;GPH1G2;Analyse Dossier technique Produit;GPHM111ADT;Cours;S1-Licence Gestion de la Production en Habillement;Non
+538615;jeudi 4 décembre 2025;jeudi;14:15;15:45;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G1;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+538625;jeudi 4 décembre 2025;jeudi;16:00;17:30;01:30;1,5;CAO;LAZAAR Abdelkader;GPH3G1;Direction d'un atelier de Coupe E1;GPHM28E1;Cours;S5-Gestion de la Production en Habillement;Non
+538681;jeudi 4 décembre 2025;jeudi;08:30;11:30;03:00;3;Atelier Filature;AAZOU Nabil;GPT1G2;Mise en oeuvre des opérations de filature 1 : Processus;GPTM114FIL;Cours;S1-Licence Gestion de la Production Textile;Non
+538959;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle D7;AMRI Chakib;GAS3G1;Sélection des fournisseurs;GASM32;Cours;S5-Gestion des achats et sourcing;Non
+538965;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle D7;AMRI Chakib;GAS3G2;Sélection des fournisseurs;GASM32;Cours;S5-Gestion des achats et sourcing;Non
+539091;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle A23;AHLAQQACH Mustapha;ELOG1G1;Recherche opérationnelle;ELOGM114RO;Cours;S1-Master E-Logistique;Non
+539097;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle A23;AHLAQQACH Mustapha;ELOG1G1;Recherche opérationnelle;ELOGM114RO;Cours;S1-Master E-Logistique;Non
+539153;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle A11;ZAHIR Btissam;MPTH2G1;Mise au Point des Produits;MPTHM231EDLC;Cours;S3-Master Management de Produit Textile-Habillement;Non
+539203;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle D11;DOUHAL Abdeslam;ITTI1G1;Matière Textile 1;ITTIM113MT;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+539249;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle B5;BEN MANSOUR Nabil;MPTH2G1;Stratégie de Distribution;MPTHM235SDD;Cours;S3-Master Management de Produit Textile-Habillement;Non
+539271;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle A18;BENATIK Abdellah;ITTI1G1;Électrotechnique;ITTIM112ELT;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+539276;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle A14;ZAHER Aziz;ITTI1G1;Anglais_S1;ITTIM116ANG;Cours;S1-Ingénierie des Textiles Techniques et Intelligents;Non
+539297;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle Tissage;EL BAKKALI Mhammed;TH3G2;Productique Tissage;THTHM35GEST;Cours;S5-GITHS5-Génie Industriel;Non
+539395;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle D3;DKHISSI Yahya;GPH2G2;Anglais_S3;GPHM234ANG;Cours;S3-Licence Gestion de la Production en Habillement;Non
+539420;jeudi 4 décembre 2025;jeudi;14:30;17:30;03:00;3;Cellule Flexible;EL BOQ Raja;IMS3G1;Projet 5 : Mise en œuvre des cellules flexibles;IMS30PRO;Cours;S5-Informatique et Management des systèmes;Non
+539428;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Métrologie;BENYOUSSIF Youssef;MPTH1G1;Fibres, Fils et Matières Textiles;MPTHM112FFM;Cours;S1-Master Management de Produit Textile-Habillement;Non
+539432;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle A22;EDDIAI Adil;CTM1G1;Mécanique des Fluides;CTMM111MEF;Cours;S1-Chimie et traitement des matériaux;Non
+539444;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle A5;MAHBOUB Oussama;ITTI2G1;IoT & Cloud Computing & Cybersécurité;ITTIM237IOT;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+539448;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle A21;SERGHINI Abdelhamid;ITTI2G1;Gestion de Production / Gestion des stocks;ITTIM233GST;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+539455;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Atelier 1 confection;EL KHALDI Amine;GPH1G1;Technique de fabrication en confection;GPHM113TFC;Cours;S1-Licence Gestion de la Production en Habillement;Non
+539458;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Atelier 1 confection;EL KHALDI Amine;GPH1G2;Technique de fabrication en confection;GPHM113TFC;Cours;S1-Licence Gestion de la Production en Habillement;Non
+539493;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle B6;CRM Crm;HSE2G1;Secourisme au travail;HSEM237SAT;Cours;S3-Master Hygiène, Sécurité et Environnement;Non
+539518;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Amphithéâtre 2;HALOUI Mourad;BDM2G1 BDM2G2;Marketing;GI_BDMM235MARK;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+539525;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle GS4;MAHBOUB Oussama;SL2G1_A SL2G1_B;Iot & Cloud Computing & Cybersécurité;GI_SLSCMM232LCCS;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+539533;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle GS4;MAHBOUB Oussama;SL2G2_B SL2G2_C;Iot & Cloud Computing & Cybersécurité;GI_SLSCMM232LCCS;Cours;S3-SLSCMS3-Ingénieur Génie Industriel;Non
+539546;jeudi 4 décembre 2025;jeudi;14:15;15:45;01:30;1,5;Amphithéâtre 1;AKEF Abdelilah;INGTCG1.1 INGTCG1.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539550;jeudi 4 décembre 2025;jeudi;16:00;17:30;01:30;1,5;Amphithéâtre 1;AKEF Abdelilah;INGTCG2.1 INGTCG2.2;Résistance des Matériaux;GI_TCM111RDM;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+539584;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle A20;HAMMOUD Rachid;D&M1G1;Transformation Digital dans le Retail;MDMM113TDR;Cours;S1-Master Distribution et Merchandising;Non
+539586;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle A20;HAMMOUD Rachid;D&M1G1;Transformation Digital dans le Retail;MDMM113TDR;Cours;S1-Master Distribution et Merchandising;Non
+539655;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle B4;MAROINE Abdelaziz;D&M2G1;Projet : création d’un concept magasin 3D;MDMM2343D;Cours;S3-Master Distribution et Merchandising;Non
+539691;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Amphithéâtre 4;SAAI El Mehdi;IMS2G1;Apprentissage Automatique et Intelligence Artificielle;IMSM211APAUT;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+539701;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle A2;CHERKAOUI Omar;HSE1G1;Dangers inhérents aux systèmes chimiques;HSEM115SCH;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+539863;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle A6;BELKBIR Larbi;CTM2G1;Propriété industrielle;CTMM237PI;Cours;S3-Chimie et traitement des matériaux;Non
+539875;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle G3;CHRAIKI Jihane;GCL3G2;Service au Client;GCLM30SER;Cours;S5-Gestion de la Chaîne Logistique;Non
+539883;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle G3;CHRAIKI Jihane;GCL3G1;Service au Client;GCLM30SER;Cours;S5-Gestion de la Chaîne Logistique;Non
+539899;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle G1;BOUYAGROUMNI Jamal;DEH2G1;Mathématiques;DEHM235MATH;Cours;S3-Licence Développement en Habillement;Non
+539900;jeudi 4 décembre 2025;jeudi;09:00;12:00;03:00;3;Salle GS1- modélisme;ADAHA Khadija;DEH1G1;Réalisation des patrons de base pour femmes E2;DEHM114E2;Cours;S1-Licence Développement en Habillement;Non
+539901;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle GS1- modélisme;ADAHA Khadija;DEH1G1;Réalisation des patrons de base pour femmes E2;DEHM114E2;Cours;S1-Licence Développement en Habillement;Non
+539960;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle A14;TAZI Selma;GPT3G1;Recherche d'emploi et création d'entreprise E1;GPTM35E1;Cours;S6-Gestion de la Production Textile;Non
+539962;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle A14;TAZI Selma;GPT3G1;Recherche d'emploi et création d'entreprise E1;GPTM35E1;Cours;S6-Gestion de la Production Textile;Non
+539966;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle D4;OUASSOU Siham;GPT3G1;Assurance qualité E1;GPTM34E1;Cours;S6-Gestion de la Production Textile;Non
+539972;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle D4;OUASSOU Siham;GPT3G2;Assurance qualité E1;GPTM34E1;Cours;S6-Gestion de la Production Textile;Non
+539993;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle  D1;ELOUALI Mustapha;GPT3G2;Supervision d'une production 2 : Suivi de Production;GPTM33;Cours;S5-Gestion de la Production Textile;Non
+540002;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle  D1;ELOUALI Mustapha;GPT3G2;Supervision d'une production 2 : Suivi de Production;GPTM33;Cours;S5-Gestion de la Production Textile;Non
+540029;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle  D1;SIARI Abdellah;GPH3G2;Coordination de l'expédition E2;GPHM27E2;Cours;S5-Gestion de la Production en Habillement;Non
+540040;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle B6;MERRAHI Mariem;HSE2G1;Gestion des urgences et des crises;HSEM237GUC;Cours;S3-Master Hygiène, Sécurité et Environnement;Non
+540046;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;G5;AIT LBACHIR Ilhame;IMS1G1;Algorithmes pour l'IA;IMSM113ALGOIA;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+540050;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle B4;ZERHOUNI Abdellah;IMS3G1;Entreprenariat;IMS35ENT;Cours;S5-Informatique et Management des systèmes;Non
+540061;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Salle GS3;HALOUI Mourad;CP3G1 CP3G2;Gestion force de vente;CPCPM29GESV;Cours;S5-GICPS5-Génie Industriel;Non
+540069;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Salle B3;SALHI Mohamed;ELOG2G1;E- Douanes Réglementation;ELOGM233EDR;Cours;S3-Master E-Logistique;Non
+540070;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Salle B3;SALHI Mohamed;ELOG2G1;E- Douanes Réglementation;ELOGM233EDR;Cours;S3-Master E-Logistique;Non
+540071;jeudi 4 décembre 2025;jeudi;14:00;15:30;01:30;1,5;Salle B3;SALHI Mohamed;ELOG2G1;E- Douanes Réglementation;ELOGM233EDR;Cours;S3-Master E-Logistique;Non
+540072;jeudi 4 décembre 2025;jeudi;15:45;17:15;01:30;1,5;Salle B3;SALHI Mohamed;ELOG2G1;E- Douanes Réglementation;ELOGM233EDR;Cours;S3-Master E-Logistique;Non
+540082;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Salle A19;CHABAB Soumia;HSE1G1;Acteurs, documents HSE;HSEM111ACT;Cours;S1-Master Hygiène, Sécurité et Environnement;Non
+540092;jeudi 4 décembre 2025;jeudi;08:45;11:45;03:00;3;Bonneterie;EL ATTAFI Mohammed;TH3G1;Productique Maille;THTHM35GESM1;Cours;S5-GITHS5-Génie Industriel;Non
+540100;jeudi 4 décembre 2025;jeudi;08:45;10:15;01:30;1,5;Amphithéâtre 5;EL BOUCHTI Mehdi;LI3G2_B LI3G2_C;Propriété industrielle/Marques;LITCM32PRO;Cours;S5-GILIS5-Génie Industriel;Non
+540105;jeudi 4 décembre 2025;jeudi;10:30;12:00;01:30;1,5;Amphithéâtre 5;EL BOUCHTI Mehdi;LI3G1_A LI3G1_B;Propriété industrielle/Marques;LITCM32PRO;Cours;S5-GILIS5-Génie Industriel;Non
+540137;jeudi 4 décembre 2025;jeudi;14:00;17:00;03:00;3;Atelier Ennoblissement: Délavage;ESSAKET Ilham;BDM2G1;Textile Aval : Ennoblissement;GI_BDMM237ENN;Cours;S3-BDMS3-Ingénieur Génie Industriel;Non
+532356;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle FC A15;BOUAOUALI Karim;LI3G1_A LI3G1_B;Leadership;LITCM31LEA;Cours;S5-GILIS5-Génie Industriel;Non
+532367;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle FC A15;BOUAOUALI Karim;LI3G2_B LI3G2_C;Leadership;LITCM31LEA;Cours;S5-GILIS5-Génie Industriel;Non
+532448;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle FC A16;BELLAFKIH Siham;LI3G2_B LI3G2_C;Ressources Humaines;LITCM31RES;Cours;S5-GILIS5-Génie Industriel;Non
+532462;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle FC A16;BELLAFKIH Siham;LI3G1_A LI3G1_B;Ressources Humaines;LITCM31RES;Cours;S5-GILIS5-Génie Industriel;Non
+532770;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle D7;MITRAB Abdellatif;GAS3G2;Les axes stratégiques du Management Achats E1;GASM30E1;Cours;S5-Gestion des achats et sourcing;Non
+532782;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle D7;MITRAB Abdellatif;GAS3G1;Les axes stratégiques du Management Achats E1;GASM30E1;Cours;S5-Gestion des achats et sourcing;Non
+532896;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle D8;OUARRACHT Salah Eddine;GAS3G2;Communication en Espagnol;GASM27;Cours;S5-Gestion des achats et sourcing;Non
+532916;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle D8;OUARRACHT Salah Eddine;GAS3G1;Communication en Espagnol;GASM27;Cours;S5-Gestion des achats et sourcing;Non
+533171;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle  D1;HAMDAOUI Abdellah;GPT3G1;Physique;GPTM31PHY;Cours;S6-Gestion de la Production Textile;Non
+533183;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle  D1;HAMDAOUI Abdellah;GPT3G2;Physique;GPTM31PHY;Cours;S6-Gestion de la Production Textile;Non
+533353;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle D2;ATWANI Mariam;GPH3G1;Gestion des approvisionnements;GPHM30;Cours;S5-Gestion de la Production en Habillement;Non
+533363;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle D2;ATWANI Mariam;GPH3G2;Gestion des approvisionnements;GPHM30;Cours;S5-Gestion de la Production en Habillement;Non
+533373;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle A12;CHELHI Khadija;GPH3G2;Gestion Base de données;GPHM35GES;Cours;S6-Gestion de la Production en Habillement;Non
+533383;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle A12;CHELHI Khadija;GPH3G1;Gestion Base de données;GPHM35GES;Cours;S6-Gestion de la Production en Habillement;Non
+533697;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle D3;KOUCHIH Abdelouahid;GPT3G2;Calcul de coût de production E1;GPTM27E1;Cours;S5-Gestion de la Production Textile;Non
+533713;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle D3;KOUCHIH Abdelouahid;GPT3G1;Calcul de coût de production E1;GPTM27E1;Cours;S5-Gestion de la Production Textile;Non
+534113;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle A8;MOZHER Abdeslam;GCL2G2;Algorithmique et Programmation E1;GCLM234AEPE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+534128;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle A8;MOZHER Abdeslam;GCL2G1;Algorithmique et Programmation E1;GCLM234AEPE1;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+535673;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle D11;FRID Abdelouahed;GPH2G1;Assurance qualite;GPHM235AQ;Cours;S3-Licence Gestion de la Production en Habillement;Non
+536274;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Salle D6;KHOUBBANE Hajar;DEH1G1;Anglais;DEHM116ANGS1;Cours;S2-Licence Développement en Habillement;Non
+536300;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Salle D6;HILAL Mustapha;DEH1G1;Espagnol;DEHM116ESPS1;Cours;S2-Licence Développement en Habillement;Non
+536815;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Atelier 2 confection;AIT JAAD Jamal;GPH1G2;Technologie des machines et équipements;GPHM114TME;Cours;S1-Licence Gestion de la Production en Habillement;Non
+537235;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Salle A23;HODAIBI Rachid;GAS1G1;Analyse des produits et des processus;GASM112APP;Cours;S1-Licence Gestion des achats et sourcing;Non
+537249;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Salle A23;HODAIBI Rachid;GAS1G2;Analyse des produits et des processus;GASM112APP;Cours;S1-Licence Gestion des achats et sourcing;Non
+537331;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Salle A1;DJOUDI Fatna;GAS1G2;Fonction de travail et formation;GASM117FON;Cours;S1-Licence Gestion des achats et sourcing;Non
+537341;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Salle A1;DJOUDI Fatna;GAS1G1;Fonction de travail et formation;GASM117FON;Cours;S1-Licence Gestion des achats et sourcing;Non
+537462;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle A2;KHOUBBANE Hajar;D&M1G1;Anglais_S1;MDMM117ANG;Cours;S1-Master Distribution et Merchandising;Non
+537650;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle A2;HILAL Mustapha;D&M1G1;Espagnol_S1;MDMM117ESP;Cours;S1-Master Distribution et Merchandising;Non
+537689;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Salle FC A17;OUALI Hicham;INGTCG31 INGTCG3.1;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+537702;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Salle FC A17;OUALI Hicham;INGTCG32 INGTCG3.2;Anglais_S1;GI_TCM116ANG;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+538499;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Atelier ennoblissement: Teinture 2;ELKHAOUDI Mustapha;GPT1G2;Vérification de la qualité de la matière E1;GPTM112E1;Cours;S1-Licence Gestion de la Production Textile;Non
+538507;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Atelier ennoblissement: Teinture 2;ELKHAOUDI Mustapha;GPT1G2;Vérification de la qualité de la matière E1;GPTM112E1;Cours;S1-Licence Gestion de la Production Textile;Non
+538528;vendredi 5 décembre 2025;vendredi;08:30;11:30;03:00;3;Salle A3;EL RHAZ Firdawss;GPH1G1;Analyse Dossier technique Produit;GPHM111ADT;Cours;S1-Licence Gestion de la Production en Habillement;Non
+538561;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle A4;EL HOUSNI Khalid;ITTI2G1;Innovation et Recherche;ITTIM236IR;Cours;S3-Ingénierie des Textiles Techniques et Intelligents;Non
+538769;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Salle A22;YOUBI Boubaker;CTM1G1;Thermochimie;CTMM114THM;Cours;S1-Chimie et traitement des matériaux;Non
+538775;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Salle A22;YOUBI Boubaker;CTM1G1;Thermochimie;CTMM114THM;Cours;S1-Chimie et traitement des matériaux;Non
+539154;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle A11;ZAHIR Btissam;MPTH2G1;Mise au Point des Produits;MPTHM231EDLC;Cours;S3-Master Management de Produit Textile-Habillement;Non
+539238;vendredi 5 décembre 2025;vendredi;14:30;17:30;03:00;3;Salle A9;TOUIL Achraf;IMS3G1;Diagnostic et mesure de la performance E2;IMS34DIAE2;Cours;S5-Informatique et Management des systèmes;Non
+539302;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle Tissage;EL BAKKALI Mhammed;TH3G1;Productique Tissage;THTHM35GEST;Cours;S5-GITHS5-Génie Industriel;Non
+539383;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle B6;NAHID Hida;HSE2G1;Réglementations sur l'Environnement;HSEM231RSE;Cours;S3-Master Hygiène, Sécurité et Environnement;Non
+539405;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;CAO;NIBRASSE Majd;DEH2G1;Développement et industrialisation CAO;DEHM236DIPEE3;Cours;S3-Licence Développement en Habillement;Non
+539470;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Salle D12;IZIKKI Kenza;GCL1G2;Introduction à la Gestion de la Chaîne Logistique E1;GCLM114INTE1;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+539476;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Salle D12;IZIKKI Kenza;GCL1G1;Introduction à la Gestion de la Chaîne Logistique E1;GCLM114INTE1;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+539607;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;G5;KHIYAR TOUFIK;IMS1G1;Communication en français;IMSM117COM;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+539609;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;G5;KHIYAR TOUFIK;IMS1G1;Communication en français;IMSM117COM;Cours;S1-Ingénieur Informatique et Management des systèmes;Non
+539623;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle Dessin;ABIA Nora;DEH3G1;Réalisation d'une collection de vêtements 1 : Patronages;DEHM31;Cours;S5-Développement en Habillement;Non
+539629;vendredi 5 décembre 2025;vendredi;08:30;11:30;03:00;3;Salle A14;ACHTAICH Naceur;ITTI1G1;Mathématiques;ITTIM122MATH;Cours;S2-Ingénierie des Textiles Techniques et Intelligents;Non
+539837;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Amphithéâtre 5;ZAIM Faiçal;EO2G1_A EO2G1_B EO2G2_B EO2G2_C;Contrôle de gestion;GI_EOSMM242CG;Cours;S4-EOSMS4-Ingénieur Génie Industriel;Non
+539858;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Laboratoire Chimie;EL BOUCHTI Mehdi;CTM2G1;Chimie Organique Avancée;CTMM234COA;Cours;S3-Chimie et traitement des matériaux;Non
+539860;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Laboratoire Chimie;EL BOUCHTI Mehdi;CTM2G1;Chimie des polymères TP;CTMM235CPOTP;Cours;S3-Chimie et traitement des matériaux;Non
+539895;vendredi 5 décembre 2025;vendredi;08:30;10:00;01:30;1,5;Salle D9;MANIANI Abdelhadi;GCL1G1;Analyse du contexte de l’entreprise;GCLM113ACE;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+539896;vendredi 5 décembre 2025;vendredi;10:15;11:45;01:30;1,5;Salle D9;MANIANI Abdelhadi;GCL1G2;Analyse du contexte de l’entreprise;GCLM113ACE;Cours;S1-Licence Gestion de la Chaîne Logistique;Non
+539919;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle G2;ZAINE Abdelhadi;GPT2G2;Communication au travail;GPTM242CAT;Cours;S3-Licence Gestion de la Production Textile;Non
+539928;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle G3;BOUSFIHA Loubna;GCL2G1;Planification de la production;GCLM235PDP;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+539931;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle G3;BOUSFIHA Loubna;GCL2G2;Planification de la production;GCLM235PDP;Cours;S3-Licence Gestion de la Chaîne Logistique;Non
+540013;vendredi 5 décembre 2025;vendredi;08:45;10:15;01:30;1,5;Salle A5;OUADERHMAN Tayeb;ELOG1G1;Aide multicritère à la décision;ELOGM114MUL;Cours;S1-Master E-Logistique;Non
+540014;vendredi 5 décembre 2025;vendredi;10:30;12:00;01:30;1,5;Salle A5;OUADERHMAN Tayeb;ELOG1G1;Aide multicritère à la décision;ELOGM114MUL;Cours;S1-Master E-Logistique;Non
+540033;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle A6;NAJIB Dalila;D&M2G1;E commerce et E merchandising;MDMM236SI;Cours;S3-Master Distribution et Merchandising;Non
+540077;vendredi 5 décembre 2025;vendredi;08:30;11:30;03:00;3;Salle A18;EL OUALIDI Moulay Ali;IMS2G1;Modélisation des Processus d'Entreprise;IMSM236MOPE;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+540096;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Bonneterie;EL ATTAFI Mohammed;TH3G2;Productique Maille;THTHM35GESM1;Cours;S5-GITHS5-Génie Industriel;Non
+540111;vendredi 5 décembre 2025;vendredi;15:00;16:30;01:30;1,5;Asynchrone;ZOUAOUI Saad;INGTCG1.1 INGTCG1.2 INGTCG2.1 INGTCG2.2 INGTCG3.1 INGTCG3.2 INGTCG4.1 INGTCG4.2;Algorithme;GI_TCM117ALGO;Cours;S1-GITCS1-Ingénieur Génie Industriel;Non
+540116;vendredi 5 décembre 2025;vendredi;08:45;11:45;03:00;3;Salle A13;ZERHOUNI Abdellah;CP3G1 CP3G2;Entreprenariat;CPTCM32ENT;Cours;S5-GICPS5-Génie Industriel;Non
+532724;samedi 6 décembre 2025;samedi;09:00;11:00;02:00;2;Salle A1;DAOU Hind;GAS3G1;Les achats durables et éco-responsable /Gestion des Marchés publics E1;GASM29E1;Cours;S5-Gestion des achats et sourcing;Non
+532735;samedi 6 décembre 2025;samedi;11:00;13:00;02:00;2;Salle A1;DAOU Hind;GAS3G2;Les achats durables et éco-responsable /Gestion des Marchés publics E1;GASM29E1;Cours;S5-Gestion des achats et sourcing;Non
+540049;samedi 6 décembre 2025;samedi;09:00;12:00;03:00;3;Amphithéâtre 4;ENNOUGOUME Zakia;IMS2G1;Développement web et Mobile;IMSM232DWM;Cours;S3-Ingénieur Informatique et Management des systèmes;Non
+540073;samedi 6 décembre 2025;samedi;10:00;11:30;01:30;1,5;MsTeams1;SALHI Mohamed;ELOG2G1;E- Douanes Réglementation;ELOGM233EDR;Cours;S3-Master E-Logistique;Non
+540074;samedi 6 décembre 2025;samedi;11:45;13:15;01:30;1,5;Ms Teams;SALHI Mohamed;ELOG2G1;E- Douanes Réglementation;ELOGM233EDR;Cours;S3-Master E-Logistique;Non
